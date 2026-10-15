@@ -1,0 +1,32 @@
+# Mohsen UX Skills
+
+Agent skills for real UX and product design work, modeled on [mattpocock/skills](https://github.com/mattpocock/skills).
+
+## Philosophy
+
+- **Small and composable.** Each skill does one job; none of them owns your whole process.
+- **Each skill fixes a failure we actually hit.** No skill is built for a hypothetical problem.
+- **Each skill encodes a named expert's method**, and says which one it follows.
+- **Rigor matches risk.** Research depth follows the cost of being wrong (see [ADR 0001](docs/adr/0001-rigor-matches-risk.md)).
+- **Facts are the agent's job; decisions are yours.**
+
+## Skills
+
+| Skill | Invoked by | What it does |
+|---|---|---|
+| [`ask-mohsen`](skills/ask-mohsen/SKILL.md) | you | Router: tells you where to start |
+| [`grill-problem`](skills/grill-problem/SKILL.md) | you | Turns a vague request into an evidence-tagged problem brief |
+| [`plan-research`](skills/plan-research/SKILL.md) | you | Turns a brief's open questions into a research plan, with ready-to-send requests and guides |
+| [`grilling`](skills/grilling/SKILL.md) | you or the agent | The interview primitive: rounds, recommendations, facts vs decisions |
+| [`evidence`](skills/evidence/SKILL.md) | you or the agent | Evidence vs assumption, strength ladder, tracing every insight to a source |
+| [`research-methods`](skills/research-methods/SKILL.md) | you or the agent | Which method for which question, depth by stakes, research without user access |
+
+The full map of planned skills is in [docs/MAP.md](docs/MAP.md).
+
+## Install
+
+Real work happens in `~/Projects/Mohsen-Skills-Playground`, which links every skill from this repo into its `.claude/skills/`. When adding a skill, link it there too.
+
+## Credits
+
+`grilling` is adapted from Matt Pocock's skills (MIT).
