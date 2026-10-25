@@ -1,6 +1,6 @@
 # خريطة Mohsen UX Skills
 
-> الحالة: **مسودة للنقاش**، 2026-10-15. ما نبني أي skill جديدة قبل ما نتفق على هذي الخريطة.
+> الحالة: **مسودة للنقاش**، 2026-10-15. آخر تعديل 2026-10-25: الإقناع صار خيط يمشي مع كل المراحل ([ADR 0002](adr/0002-persuasion-is-a-thread.md)). ما نبني أي skill جديدة قبل ما نتفق على هذي الخريطة.
 
 ## 1. ليش الخريطة بهذا الشكل
 
@@ -44,6 +44,18 @@
 
 **القاعدة:** المراحل مو خطوات إجبارية. الموجّه `ask-mohsen` يحدد لك من وين تدخل، على حسب الملفات الموجودة والمخاطرة.
 
+### الإقناع: خيط يمشي مع كل المراحل
+
+بحث ما أحد تبنّاه ما غيّر شي. المرجع Tomer Sharon (*It's Our Research*): أصحاب المصلحة يشاركون في البحث، فتصير النتايج نتايجهم. ونبدأ بمقابلاتهم على طريقة Erika Hall. القواعد في `stakeholders`، والسجل في `STAKEHOLDERS.md`.
+
+| المرحلة | وش يصير |
+|---|---|
+| 1. صياغة المشكلة | نحدد مين يقرر في كل فريق، ووش يهمه، ووش الدليل اللي يقنعه |
+| 2. خطة البحث | نخطط مشاركتهم: يحضرون مقابلات، أو يراجعون بيانات، أو يجاوبون أسئلة بأنفسهم |
+| 4. التحليل | نحلل النتايج معهم في جلسة، مو نسلّمهم ملف جاهز |
+| 5. الحلول | يشاركون في تقييم الحلول، وهم أصحاب مخاطر Cagan في الجدوى التجارية والتقنية |
+| النهاية | `make-the-case` يجمع اللي شافوه قبل، فما فيه مفاجآت |
+
 ## 3. الـ skills
 
 ### القطع الأساسية (model-invoked): تحمل المنهج، والـ agent يستدعيها بنفسه
@@ -57,19 +69,21 @@
 | `desk-research` | بحث يسويه الـ agent في الخلفية بدونك: تقييمات المتجر، والمنافسين، والقطاعات المشابهة. ويطلّع ملف فيه المصادر | ⬜ |
 | `prototype` | نموذج أولي HTML سريع يجاوب سؤال تصميم واحد | ⬜ |
 | `critique` | تقييم واجهة بمعايير Nielsen. كل ملاحظة لها شدة، ومربوطة بالمعيار اللي تخالفه | ⬜ |
+| `stakeholders` | قواعد الإقناع: مين يقرر، ووش يقنعه، وكيف يشارك في البحث، وما نفاجئه بنتيجة. المرجع Tomer Sharon | ✅ موجودة |
 
 ### الـ orchestrators (user-invoked): أنت تشغّلها، وهي تركّب القطع الأساسية
 
 | Skill | تركّب | الملف الناتج | الحالة |
 |---|---|---|---|
 | `ask-mohsen` | موجّه يقول لك من وين تبدأ | — | ✅ |
-| `grill-problem` | grilling + evidence (و product-model لما تنبني) | `BRIEF.md` | ✅ |
-| `plan-research` | grilling + research-methods + evidence | `RESEARCH-PLAN.md` | ✅ |
+| `grill-problem` | grilling + evidence + stakeholders (و product-model لما تنبني) | `BRIEF.md` و `STAKEHOLDERS.md` | ✅ |
+| `plan-research` | grilling + research-methods + evidence + stakeholders | `RESEARCH-PLAN.md` | ✅ |
 | `synthesize` | evidence + product-model | `OPPORTUNITIES.md` | ⬜ |
 | `explore-solutions` | grilling + prototype + evidence | `DECISIONS.md` | ⬜ |
+| `make-the-case` | evidence + stakeholders | عرض لكل صاحب مصلحة: المشكلة، والدليل، والتوصية، وتكلفة إننا ما نسوي شي | ⬜ |
 | `retro` | — | تعديلات على الـ skills نفسها | ⬜ |
 
-المجموع **13 skill**: 7 قطع أساسية و6 orchestrators. هذا الحد، وأي skill إضافية لازم تتجاوز شرط "ما ينفع نركّبها من الموجود".
+المجموع **15 skill**: 8 قطع أساسية و7 orchestrators (كان 13، وانرفع بقرار [ADR 0002](adr/0002-persuasion-is-a-thread.md)). هذا الحد، وأي skill إضافية لازم تتجاوز شرط "ما ينفع نركّبها من الموجود".
 
 ### مرشّحة، ما تنبنى إلا إذا طلع لها خطأ حقيقي
 
@@ -94,6 +108,7 @@ Mohsen-Skills-Playground/
 ├── ACTORS.md            ← product-model (العميل، التاجر، المندوب…)
 └── problems/<feature>/
     ├── BRIEF.md         ← grill-problem
+    ├── STAKEHOLDERS.md  ← stakeholders (يكبر مع كل مرحلة)
     ├── RESEARCH-PLAN.md ← plan-research
     ├── evidence/        ← أنت و desk-research
     ├── OPPORTUNITIES.md ← synthesize
@@ -107,11 +122,13 @@ Mohsen-Skills-Playground/
 
 1. ✅ grilling و grill-problem (اختبرناها على الهدايا)
 2. ✅ evidence و research-methods و plan-research
-3. ⬜ **الحين:** نطبّق plan-research على الهدايا، وبعدها desk-research (المنافسين والتقييمات)
-4. ⬜ synthesize و product-model (بعد ما توصل البيانات)
-5. ⬜ explore-solutions و prototype
-6. ⬜ critique
-7. ⬜ retro
+3. ✅ stakeholders (طلعت فجوتها في مشروع المنتجات غير المتوفرة)
+4. ⬜ **الحين:** نطبّق plan-research على المنتجات غير المتوفرة، وبعدها desk-research. (الهدايا متوقفة)
+5. ⬜ synthesize و product-model
+6. ⬜ explore-solutions و prototype
+7. ⬜ critique
+8. ⬜ make-the-case
+9. ⬜ retro
 
 ## 7. قرارات
 

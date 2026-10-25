@@ -30,3 +30,4 @@ These hold the discipline; the skills above call them, and you can call them dir
 - **`grilling`**: the interview: rounds, recommendations, facts are the agent's job and decisions are the user's.
 - **`evidence`**: label every claim about users as evidence or assumption, grade its strength, trace it to a source.
 - **`research-methods`**: which method answers which question, how deep to go for the stakes, and what to do without access to users.
+- **`stakeholders`**: who inside the company decides, what evidence moves them, and how they take part in the research.

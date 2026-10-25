@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Plan research
 
-Call the Skill tool three times, for "grilling", "research-methods", and "evidence". This file says what to plan and what to produce. Converse in the user's language; write every output file in it too (Arabic by default).
+Call the Skill tool four times, for "grilling", "research-methods", "evidence", and "stakeholders". This file says what to plan and what to produce. Converse in the user's language; write every output file in it too (Arabic by default).
 
 ## 1. Read the brief
 
@@ -26,7 +26,9 @@ Done when: every research question has a rank, and every constraint is settled o
 
 Use `research-methods`: the question picks the method, the stakes in the brief set the depth, and the constraints pick the rung on the no-access ladder. For each question, state **what answer would change the decision**. A question whose answer changes nothing is cut, and the cut is recorded.
 
-Done when: every remaining question has a method, a source or participants, an owner, and a decision it informs.
+Then read `STAKEHOLDERS.md` (start it if missing). For each decider, pick the research they take part in and the evidence they'll accept; a decider's objection becomes a research question.
+
+Done when: every remaining question has a method, a source or participants, an owner, and a decision it informs; and every decider has a part in the plan.
 
 ## 4. Write the plan and its pieces
 
@@ -41,6 +43,10 @@ Write `problems/<feature>/RESEARCH-PLAN.md`:
 ## Questions
 | # | Research question | Risk | Method | Source / participants | Owner | Changes which decision |
 |---|---|---|---|---|---|---|
+
+## Stakeholder involvement
+| Decider | Takes part in | Evidence they'll accept | When they see findings |
+|---|---|---|---|
 
 ## Order
 <what runs first and what waits on it; data and teardown usually go first because they need no recruiting>

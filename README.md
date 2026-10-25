@@ -8,6 +8,7 @@ Agent skills for real UX and product design work, modeled on [mattpocock/skills]
 - **Each skill fixes a failure we actually hit.** No skill is built for a hypothetical problem.
 - **Each skill encodes a named expert's method**, and says which one it follows.
 - **Rigor matches risk.** Research depth follows the cost of being wrong (see [ADR 0001](docs/adr/0001-rigor-matches-risk.md)).
+- **Persuasion is a thread, not a stage.** Decision-makers take part in the research from the start (see [ADR 0002](docs/adr/0002-persuasion-is-a-thread.md)).
 - **Facts are the agent's job; decisions are yours.**
 
 ## Skills
@@ -20,6 +21,7 @@ Agent skills for real UX and product design work, modeled on [mattpocock/skills]
 | [`grilling`](skills/grilling/SKILL.md) | you or the agent | The interview primitive: rounds, recommendations, facts vs decisions |
 | [`evidence`](skills/evidence/SKILL.md) | you or the agent | Evidence vs assumption, strength ladder, tracing every insight to a source |
 | [`research-methods`](skills/research-methods/SKILL.md) | you or the agent | Which method for which question, depth by stakes, research without user access |
+| [`stakeholders`](skills/stakeholders/SKILL.md) | you or the agent | Bring decision-makers into the research so they adopt it (Tomer Sharon) |
 
 The full map of planned skills is in [docs/MAP.md](docs/MAP.md).
 

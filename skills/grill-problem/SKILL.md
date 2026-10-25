@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 A request like "improve the gifts feature" is a **solution-shaped request**: it names a place in the product, not a problem. Your job is to find the problem hiding behind it, before anyone sketches anything.
 
-Call the Skill tool twice, for "grilling" and "evidence". This file says what to grill about and what to produce.
+Call the Skill tool three times, for "grilling", "evidence", and "stakeholders". This file says what to grill about and what to produce.
 
 ## 1. Read what already exists
 
@@ -27,6 +27,7 @@ These are the branches. Each must be settled, as evidence or as a labeled assump
 - **Evidence**: what do we actually know, and how? List what's missing.
 - **Constraints**: deadline, tech limits, business rules, things that cannot change.
 - **Stakes**: if we get this wrong, what does it cost? High, medium, or low. This sets research depth later, in `/plan-research`.
+- **Deciders**: who inside the company must agree for anything to ship, and what does each believe now? Start `STAKEHOLDERS.md` per `stakeholders`.
 
 ## 3. Write the brief
 
