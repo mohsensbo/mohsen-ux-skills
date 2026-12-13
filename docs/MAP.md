@@ -62,13 +62,13 @@
 
 | Skill | وظيفتها | الحالة |
 |---|---|---|
-| `grilling` | الاستجواب على جولات، مع توصية لكل سؤال. جمع المعلومات شغل الـ agent، والقرار حقك | ✅ موجودة |
+| `grilling` | سؤال واحد في كل مرة، مع توصية لكل سؤال. جمع المعلومات شغل الـ agent، والقرار حقك | ✅ موجودة |
 | `evidence` | قواعد التعامل مع الأدلة: نفصل الدليل عن الافتراض، ونحدد قوة كل دليل (مباشر، أو غير مباشر، أو رأي)، وكل insight لازم يرجع لمصدره. والمستخدمين المولّدين بالـ AI ما يُعتبرون دليل | ✅ موجودة |
-| `product-model` | لغة المنتج المشتركة: `GLOSSARY.md` للمصطلحات، و `ACTORS.md` لكل طرف (العميل والتاجر والمندوب) ووظيفته | ⬜ |
+| `product-model` | قواعد المنتج والأطراف والتزاماتهم واختلاف الرحلات وأثر ذلك على القرار | V2 · قيد الاختبار |
 | `research-methods` | مرجع طرق البحث: كل طريقة وش السؤال اللي تجاوبه، وكم تكلّف، ووش البديل إذا ما فيه وصول للمستخدمين. وفيه ملفات تفصيلية للمقابلات (Mom Test) والاستبيانات وتحليل المنافسين | ✅ موجودة |
-| `desk-research` | بحث يسويه الـ agent في الخلفية بدونك: تقييمات المتجر، والمنافسين، والقطاعات المشابهة. ويطلّع ملف فيه المصادر | ⬜ |
-| `prototype` | نموذج أولي HTML سريع يجاوب سؤال تصميم واحد | ⬜ |
-| `critique` | تقييم واجهة بمعايير Nielsen. كل ملاحظة لها شدة، ومربوطة بالمعيار اللي تخالفه | ⬜ |
+| `desk-research` | بحث يسويه الـ agent في الخلفية بدونك: تقييمات المتجر، والمنافسين، والقطاعات المشابهة. ويطلّع ملف فيه المصادر | V2 · قيد الاختبار |
+| `prototype` | نموذج أولي HTML سريع يجاوب سؤال تصميم واحد | V2 · قيد الاختبار |
+| `critique` | تقييم واجهة بمعايير Nielsen. كل ملاحظة لها شدة، ومربوطة بالمعيار اللي تخالفه | V2 · قيد الاختبار |
 | `stakeholders` | قواعد الإقناع: مين يقرر، ووش يقنعه، وكيف يشارك في البحث، وما نفاجئه بنتيجة. المرجع Tomer Sharon | ✅ موجودة |
 
 ### الـ orchestrators (user-invoked): أنت تشغّلها، وهي تركّب القطع الأساسية
@@ -76,10 +76,10 @@
 | Skill | تركّب | الملف الناتج | الحالة |
 |---|---|---|---|
 | `ask-mohsen` | موجّه يقول لك من وين تبدأ | — | ✅ |
-| `grill-problem` | grilling + evidence + stakeholders (و product-model لما تنبني) | `BRIEF.md` و `STAKEHOLDERS.md` | ✅ |
+| `grill-problem` | grilling + evidence + stakeholders + product-model | `BRIEF.md` و `STAKEHOLDERS.md` | ✅ |
 | `plan-research` | grilling + research-methods + evidence + stakeholders | `RESEARCH-PLAN.md` | ✅ |
-| `synthesize` | evidence + product-model | `OPPORTUNITIES.md` | ⬜ |
-| `explore-solutions` | grilling + prototype + evidence | `DECISIONS.md` | ⬜ |
+| `synthesize` | evidence + product-model | `OPPORTUNITIES.md` | V2 · قيد الاختبار |
+| `explore-solutions` | grilling + prototype + evidence | `DECISIONS.md` | V2 · قيد الاختبار |
 | `make-the-case` | evidence + stakeholders | عرض لكل صاحب مصلحة: المشكلة، والدليل، والتوصية، وتكلفة إننا ما نسوي شي | ⬜ |
 | `retro` | — | تعديلات على الـ skills نفسها | ⬜ |
 
@@ -104,9 +104,10 @@
 
 ```
 Mohsen-Skills-Playground/
-├── GLOSSARY.md          ← product-model (مصطلحات المنتج)
-├── ACTORS.md            ← product-model (العميل، التاجر، المندوب…)
 └── problems/<feature>/
+    ├── PRODUCT.md       ← product-model
+    ├── MY-TASKS.md      ← plan-research
+    ├── PROTOTYPE.md     ← prototype
     ├── BRIEF.md         ← grill-problem
     ├── STAKEHOLDERS.md  ← stakeholders (يكبر مع كل مرحلة)
     ├── RESEARCH-PLAN.md ← plan-research
@@ -118,17 +119,7 @@ Mohsen-Skills-Playground/
 
 ## 6. ترتيب البناء
 
-نبني الـ skills على حسب ما يوصل مشروع الهدايا لكل مرحلة، مو كلها دفعة وحدة. كذا كل skill تُختبر في شغل حقيقي من أول يوم، وما نضطر نغيّر رأينا كل شوي:
-
-1. ✅ grilling و grill-problem (اختبرناها على الهدايا)
-2. ✅ evidence و research-methods و plan-research
-3. ✅ stakeholders (طلعت فجوتها في مشروع المنتجات غير المتوفرة)
-4. ⬜ **الحين:** نطبّق plan-research على المنتجات غير المتوفرة، وبعدها desk-research. (الهدايا متوقفة)
-5. ⬜ synthesize و product-model
-6. ⬜ explore-solutions و prototype
-7. ⬜ critique
-8. ⬜ make-the-case
-9. ⬜ retro
+النسخة الأولى: 7 مهارات. النسخة الثانية المرشحة: 13 مهارة، تبدأ بفهم المنتج وتصل إلى نقد النموذج. بقيت `make-the-case` و`retro` يدويتين. راجع [سجل الفجوات وشروط اختبار V2](V2.md). وجود المهارة لا يعني إثبات فعاليتها.
 
 ## 7. قرارات
 

@@ -6,13 +6,13 @@ disable-model-invocation: true
 
 # Plan research
 
-Call the Skill tool four times, for "grilling", "research-methods", "evidence", and "stakeholders". This file says what to plan and what to produce. Converse in the user's language; write every output file in it too (Arabic by default).
+Load `product-model`, `grilling`, `research-methods`, `evidence` and `stakeholders`. Write in the user's language (Arabic by default). Use only released sources in blind work.
 
 ## 1. Read the brief
 
 Read `problems/<feature>/BRIEF.md` and everything under `problems/<feature>/evidence/`. If there is no brief, stop and tell the user to run `/grill-problem` first.
 
-Done when: every assumption row and every open question in the brief is listed.
+Recheck `product-model` even with an existing brief. Include every open question and assumption. Turn missing rules into verification tasks before committing to a sample. Explain which paths the sample includes or excludes and why. Start before the point of friction when expectations form upstream. Keep draft plans provisional.
 
 ## 2. Turn them into research questions
 
@@ -51,6 +51,9 @@ Write `problems/<feature>/RESEARCH-PLAN.md`:
 ## Order
 <what runs first and what waits on it; data and teardown usually go first because they need no recruiting>
 
+## Coverage
+<path × participant criteria × decision, exclusions, whether a walkthrough and competitor review would change the decision; justify omissions>
+
 ## Cut
 <questions dropped and why>
 ```
@@ -59,5 +62,6 @@ Then write each piece someone has to act on, in the format the matching referenc
 
 - requests to other people (data, recruiting) under `requests/<recipient>.md`, ready to send as-is;
 - interview guides, survey drafts, and teardown templates under `guides/<method>.md`.
+- `MY-TASKS.md` in execution order, not risk order: dependency, action, file to send, recipient, what to bring back, next decision. Draft only; do not send or recruit automatically.
 
 Done when: the plan's every row points at a request or guide that exists, and the user confirms the order.

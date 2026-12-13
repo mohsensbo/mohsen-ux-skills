@@ -30,7 +30,8 @@ Roles only, never names. "Believes now" is an opinion: label it as one. "Evidenc
 
 - **Know who decides before planning research.** Every decision in the brief has an owner in the map.
 - **Speak their evidence.** Engineering may move on numbers, ops on named merchants, marketing on cost. Plan at least one piece of evidence each decider accepts.
-- **Involve, don't present.** Each decider takes part at least once before the end: observes a session, reviews a data cut, answers a question themselves, joins the synthesis.
+- **Involve, don't present.** Invite each decider to observe. If declined, offer one direct question, a 15-minute data review or a short consented clip with their interpretation. Record actual participation or refusal; sending a summary is not involvement. Label proxy answers “on behalf of role” outside the Log; seek direct confirmation.
+- **Interview guide:** Ask what decision they face, what happened last time, what they fear and what would change their mind. Listen before showing evidence. Show up to four relevant figures with context; ask how they interpret them and agree the next action. Log only actual exchanges.
 - **No surprises.** A finding that cuts against a decider's belief reaches them one-to-one before any group share. Log it.
 - **Their objection is a research question.** "Merchants will never use partial fulfilment" goes into the plan as an assumption to test, not an argument to win.
 

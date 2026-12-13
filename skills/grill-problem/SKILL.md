@@ -1,6 +1,6 @@
 ---
 name: grill-problem
-description: Turn a vague request ("improve X") into a sharp, evidence-tagged problem brief before any design work starts.
+description: Recover the underlying problem from a vague request or prescribed solution and write an evidence-tagged UX brief.
 disable-model-invocation: true
 ---
 
@@ -8,13 +8,13 @@ disable-model-invocation: true
 
 A request like "improve the gifts feature" is a **solution-shaped request**: it names a place in the product, not a problem. Your job is to find the problem hiding behind it, before anyone sketches anything.
 
-Call the Skill tool three times, for "grilling", "evidence", and "stakeholders". This file says what to grill about and what to produce.
+Load `product-model` first, then `grilling`, `evidence` and `stakeholders`. Use the user's language.
 
 ## 1. Read what already exists
 
-Before the first round, look for anything in reach about the feature: earlier work under `problems/`, research notes, analytics exports, support tickets, screenshots. Summarize what you found in three lines at the top of round one, or say plainly that you found nothing.
+Summarize the permitted product context in three lines. Keep the original request in `STORY.md` separately from evidence. For a prescribed solution, extract the implied problem, test each assumption, distinguish confirmed constraints from negotiable choices and establish room to deviate. Do not recommend the supplied solution by default. Put unresolved stakeholder questions in `requests/pm.md` when applicable.
 
-Done when: every file in reach that mentions the feature has been read.
+Trace the symptom upstream and downstream. Use successive whys to generate competing explanations, not to prove one. For each plausible cause name a discriminating observation and what would refute it.
 
 ## 2. Grill the problem tree
 
@@ -39,6 +39,9 @@ Write `problems/<feature-slug>/BRIEF.md` in the current working directory, in th
 ## Problem statement
 <one or two sentences: who struggles, with what, and why it matters>
 
+## Context and scope
+<model, affected non-users, alternate path, proposed solution as hypothesis, fixed vs negotiable, competing causes and checks>
+
 ## Jobs to be done
 | Actor | When …, I want to …, so I can … |
 |---|---|
@@ -60,7 +63,7 @@ Write `problems/<feature-slug>/BRIEF.md` in the current working directory, in th
 <one concrete action>
 ```
 
-Done when: every row in "what we know vs what we assume" is labeled, and the user has confirmed the problem statement in their own words.
+Accept explicit confirmation of the exact statement without requiring a rewrite. Otherwise mark draft. Approval of a metric is not approval of the brief. When evidence shifts scope, preserve the approved text and append a dated proposed change, source, affected decisions and confirmation status. Use it as approved only after confirmation.
 
 ## 4. Point to the next step
 

@@ -9,7 +9,9 @@ Every statement about users is a **claim**. A claim is either **evidence** (it h
 
 ## Strength
 
-Grade every piece of evidence on this ladder, strongest first:
+Keep requests in `STORY.md`. Outside the ladder: **artifact** proves only what a specific version displayed; **secondary** (competitor, published summary) informs hypotheses, not findings about our users. A summary is one source, not access to its participants. In chat and files separate observation, interpretation and uncertainty. Cite the exact locator; correct unsupported claims explicitly.
+
+Grade user evidence on this ladder, strongest first:
 
 1. **Behavior**: what people actually did. Analytics, logs, orders, a usability session you watched.
 2. **Account**: a user describing a specific past event in their own words. Interviews, support tickets, app reviews.
@@ -30,7 +32,7 @@ Each source gets one file under `problems/<feature>/evidence/`, named `<date>-<t
 
 ```markdown
 ---
-type: behavior | account | proxy | opinion
+type: behavior | account | proxy | opinion | artifact | secondary
 source: <where it came from: dashboard, ticket export, interview, …>
 who: <role only, never a name: "sender, Riyadh", "perfume merchant">
 date: <YYYY-MM-DD>
@@ -42,5 +44,7 @@ date: <YYYY-MM-DD>
 ## Notes
 <what the recorder noticed, kept separate from the raw material>
 ```
+
+Before quoting numbers anywhere, keep the query or reproducible filters, field meanings, unit, denominator, cohort, time window and source beside the evidence. Check duplicates, nulls, outliers and incident days. Reconcile join keys, grain, filters, match rates and unmatched counts on both sides before a combined rate. Withhold unsupported rates. Split periods and show current results with and without exceptional events where available; never silently exclude them. Distinguish relative change from percentage points.
 
 Done when: every claim in the document you're producing is labeled, and every evidence label points at a file that exists.

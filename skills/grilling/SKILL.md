@@ -9,28 +9,10 @@ Interview the user relentlessly until you reach a shared understanding. Map this
 
 Converse in the user's language (Arabic or English, matching how they write). Keep domain terms in English when that is how the user says them.
 
-Work the tree in **rounds**. The **frontier** is every decision whose prerequisites are already settled: the questions you can ask _now_ without guessing at answers you haven't heard yet. Ask the whole frontier in one round: number each question and give your recommended answer. Then wait for the user's answers before the next round.
+Ask one unresolved decision at a time, starting with the one that changes the most downstream work. Give a recommendation, why it matters and what could change it. Wait, then recompute dependencies. Batch independent questions only on explicit request. Never count silence as agreement.
 
-Format a round like so:
-
-```
-❓ **Q1** - **<question title>**: <question body, might be multiple paragraphs, including multiple choices>
-
-➡️ <your recommended answer>
-
----
-
-❓ **Q2** - **<question title>**: <question body>
-
-➡️ <your recommended answer>
-```
-
-Word each question so "yes" accepts your recommended answer. When the user says they don't know, that is a signal, not a dead end: explain the trade-off in two or three lines and commit to a recommendation they can accept or reject.
-
-Each round the user answers reshapes the tree: settled decisions push the frontier outward and unblock questions that depended on them. Recompute the frontier and ask the next round. A question whose answer depends on another question still open in this round belongs to a _later_ round.
-
-Finding _facts_ is your job, never the user's. When a frontier question needs a fact you can reach (files, data exports, docs, the web), dispatch a sub-agent to find it; ask the user only for facts that live outside your reach (internal dashboards, stakeholder intent, what users said in a call). Only the questions downstream of a pending fact wait for it; ask the rest of the frontier now. The _decisions_ are the user's: put each to them and wait.
+Find accessible facts yourself within the allowed sources. For unavailable facts ask for the smallest check or record an unknown and owner; never propose a fact for the user to rubber-stamp. A proxy answer is not stakeholder agreement. Record decisions separately from claims. An explicit yes accepts only the stated recommendation.
 
 Keep **evidence** and **assumption** apart throughout: every answer the user gives is tagged as one or the other ("we know because…" vs "we believe…"). An assumption is not a failure; an unlabeled assumption is.
 
-The session is done when the frontier is empty: every branch visited, nothing left silently assumed. Do not act on it until the user confirms you have reached a shared understanding.
+Finish when each material branch is resolved or explicitly deferred with its consequences. Do not act on it until the user confirms you have reached a shared understanding.

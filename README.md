@@ -13,15 +13,23 @@ Agent skills for real UX and product design work, modeled on [mattpocock/skills]
 
 ## Skills
 
+V2 candidate, not yet benchmarked. See [gap register and acceptance criteria](docs/V2.md).
+
 | Skill | Invoked by | What it does |
 |---|---|---|
 | [`ask-mohsen`](skills/ask-mohsen/SKILL.md) | you | Router: tells you where to start |
-| [`grill-problem`](skills/grill-problem/SKILL.md) | you | Turns a vague request into an evidence-tagged problem brief |
+| [`grill-problem`](skills/grill-problem/SKILL.md) | you | Turns a vague or prescribed request into an evidence-tagged problem brief |
 | [`plan-research`](skills/plan-research/SKILL.md) | you | Turns a brief's open questions into a research plan, with ready-to-send requests and guides |
-| [`grilling`](skills/grilling/SKILL.md) | you or the agent | The interview primitive: rounds, recommendations, facts vs decisions |
+| [`grilling`](skills/grilling/SKILL.md) | you or the agent | The interview primitive: one question at a time, recommendations, facts vs decisions |
 | [`evidence`](skills/evidence/SKILL.md) | you or the agent | Evidence vs assumption, strength ladder, tracing every insight to a source |
 | [`research-methods`](skills/research-methods/SKILL.md) | you or the agent | Which method for which question, depth by stakes, research without user access |
 | [`stakeholders`](skills/stakeholders/SKILL.md) | you or the agent | Bring decision-makers into the research so they adopt it (Tomer Sharon) |
+| [`product-model`](skills/product-model/SKILL.md) | you or the agent | Check product rules, affected actors and alternate journeys before deciding |
+| [`desk-research`](skills/desk-research/SKILL.md) | you or the agent | Compare external patterns and their limits |
+| [`synthesize`](skills/synthesize/SKILL.md) | you | Turn evidence into traceable opportunities |
+| [`explore-solutions`](skills/explore-solutions/SKILL.md) | you | Compare alternatives and design a test |
+| [`prototype`](skills/prototype/SKILL.md) | you or the agent | Build and exercise a safe interactive flow |
+| [`critique`](skills/critique/SKILL.md) | you or the agent | Inspect decisions, accessibility and recovery against evidence |
 
 The full map of planned skills is in [docs/MAP.md](docs/MAP.md).
 

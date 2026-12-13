@@ -19,6 +19,9 @@ The cost of being wrong sets how deep to go. State which path you chose and why;
 
 | The question asks | Method | Reference |
 |---|---|---|
+| What rule actually runs? | Ask the responsible team for configuration, version and an exception; verify against the flow | `product-model` |
+| What happens in context? | Contextual inquiry (Beyer & Holtzblatt), with consent during real work; ask about observed exceptions | [WALKTHROUGH.md](WALKTHROUGH.md) |
+| Can they complete and recover? | Moderated usability task | [WALKTHROUGH.md](WALKTHROUGH.md) |
 | **Why** do people do it? **How** do they go about it? | Interviews about specific past events | [INTERVIEWS.md](INTERVIEWS.md) |
 | **Where** does it break? **How much**? | Product data and funnels | [DATA.md](DATA.md) |
 | **How many** people have this need or attitude? | Short survey, only after qualitative work defines the answer options | [SURVEYS.md](SURVEYS.md) |
@@ -32,6 +35,6 @@ Lack of access changes the method, never the standard. Climb down this ladder on
 
 1. **Proxies**: support, account managers, ops, couriers. Ask what they _observed_, never what they think users want. See the proxy branch in [INTERVIEWS.md](INTERVIEWS.md).
 2. **What users already wrote**: tickets, app reviews, social posts, chat logs.
-3. **Walk the flow yourself**, on every actor's side, with real orders.
+3. **Walk the flow yourself** using [WALKTHROUGH.md](WALKTHROUGH.md) on each relevant side, without live transactions.
 4. **Data**: see [DATA.md](DATA.md).
-5. **Small reversible experiments**: ship a change to a slice of users and watch behavior. Users answer by acting.
+5. **Small reversible experiments**: propose a limited test with a stop rule. Deployment requires separate authorization.
