@@ -11,7 +11,7 @@ When the question is **why**, use interviews instead.
 
 ## Rules
 
-- **2–3 questions.** Every extra question costs responses and attention.
+- **Keep only decision-relevant items.** Every extra question costs responses and attention.
 - Ask about **behavior that happened**: "Have you sent a gift through the app in the last 3 months?" Never ask about the future ("Would you use…?").
 - **One idea per question.** "Was it fast and easy?" is two questions.
 - **Neutral wording.** No adjectives that hint at the answer.

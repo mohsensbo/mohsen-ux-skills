@@ -30,4 +30,4 @@ When interviewing staff who are close to users (support, account managers, ops):
 
 ## Sample size
 
-5–8 people per actor type is enough to see the main patterns. Merchants, senders, and receivers are different actors: each needs its own sessions.
+Sample across circumstances that could reverse the decision. Recruit different roles when one cannot speak for another. Extend if consequential variation remains unexplored; a fixed count cannot guarantee coverage.

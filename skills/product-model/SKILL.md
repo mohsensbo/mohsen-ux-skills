@@ -1,11 +1,22 @@
 ---
 name: product-model
-description: Resolve product vocabulary, rules and journey differences that change a UX decision. Reuse established context when framing research, selecting participants, defining metrics or reviewing a flow.
+description: Use first when someone proposes changing how a product behaves (ranking, defaults, pricing, eligibility, steps, notifications), before weighing the evidence for it. Traces what happens after the user acts, who else must act, and where the business gains or loses, so a change that moves one metric is not mistaken for a better outcome. Also resolves product terms and rules that change a UX decision.
 ---
 
 # Understand the product
 
 Work in the user's language. Start with the decision at risk, not a product inventory. Ask yourself: **what could look identical on screen but mean something different to the customer or the business?**
+
+## Before judging a proposed change
+
+Evidence that users want something does not show the product can deliver it. Before assessing interviews, surveys or competitors, follow the proposal one step past the metric it moves:
+
+- **Who acts next?** Name every party that must accept, fulfil, pay or approve after the user's action, and what each can refuse, delay or run out of.
+- **What already serves this need?** Name the paths customers use today for the same need (another payment method, a support channel, a workaround), with their share and cost. The proposal competes with them, and may only move customers between them.
+- **Where is value recognised, and at what cost?** Find the point where the outcome counts for the customer and the business, such as completed rather than started, or paid rather than requested. Name how this product itself earns or loses on each outcome, separately from the other parties, and what each outcome costs it (fees, subsidies, refunds, margin), so a rise in the metric cannot hide a loss. Measure there.
+- **Who is pushed aside?** Ask who loses visibility, volume or choice when attention is redistributed, and what happens to them.
+
+When you can choose what to read, prefer sources on how the flow and the other parties actually behave over sources that restate the evidence already presented. If those rules are unavailable, state the assumption and the check that would settle it.
 
 ## Consult first, model only the gap
 
@@ -25,18 +36,6 @@ In blind work consult **only explicitly released inputs**, never sibling files, 
 
 For substantive documentation use `problems/<feature>/PRODUCT.md` beside the brief. In read-only or routing work return the delta in chat instead. Link stable definitions from an existing product-scoped glossary; propose shared edits only for confirmed reusable terms. Keep hypotheses and case exceptions local. Update settled distinctions in place as they emerge, preserving dated superseded rules and their sources. Flag affected brief, sample, metric or design for review; do not silently rewrite approved decisions.
 
-```markdown
-# Product, market, version and date
-Decision / scope / aliases / value exchange:
-Term in context: includes … / excludes … / event if verified …
+Use the [model template](MODEL.md) only for a structured handoff.
 
-| Stage and actor | Visible promise or action | Backstage rule and owner | Cost, consequence or recovery | Source + location or unknown |
-|---|---|---|---|---|
-
-| Condition changed | Expected difference | Evidence status + locator | Decision affected | Check and owner |
-|---|---|---|---|---|
-
-Proceed with … / hold … until …
-```
-
-Stop when the next decision is supported or its blocker is explicit. Hand off **rule → exception → source or uncertainty → changed action**. Allow discovery and conditional alternatives while holding only dependent commitments. Never treat a missing file as a reason to invent a rule.
+Stop when the next decision is supported or its blocker is explicit. Explain how the rule or exception changes the action and how you know. Allow discovery and conditional alternatives while holding only dependent commitments. Never treat a missing file as a reason to invent a rule.

@@ -7,11 +7,11 @@ NN/g calls competitive evaluation a good first research activity: it shows how o
 - **Direct competitors**: apps doing the same job in the same market.
 - **Analogous**: any product, in any industry, that solves the same underlying job. For gifting: flower shops, digital gift cards, coffee chains, large e-commerce.
 
-Pick 3–6. More gets shallow.
+Choose contrasts that could challenge transfer. Stop when another example would not inform the decision.
 
 ## What to capture
 
-For each product, walk the same flow end to end and record:
+For each product, inspect the equivalent part of the flow in a safe environment and record:
 
 - **Entry**: where the user first meets the feature.
 - **Steps**: each screen, with a screenshot, and what the user must decide there.
@@ -20,6 +20,6 @@ For each product, walk the same flow end to end and record:
 
 ## Output
 
-A comparison table (rows = hard parts, columns = products), then a short list of **patterns worth testing**, each tied to a problem in the brief.
+For a multi-product handoff use a comparison table (rows = hard parts, columns = products), then a short list of **patterns worth testing**, each tied to a problem in the brief.
 
 A teardown shows what others do, never whether it works for our users. Its patterns are assumptions until tested.

@@ -6,33 +6,13 @@ disable-model-invocation: true
 
 # Ask Mohsen
 
-A router over the skills in this repo. Describe your situation; get pointed at one next step.
+What is the next decision the available information cannot support? Recommend the skill that closes that gap, in the user's language. Check its SKILL.md before describing it. A missing document is not a missing decision. In blind work use only released inputs, never evaluator files or external searches.
 
-Before stating what a skill does, read its SKILL.md: the summaries here are for orientation only. Converse in the user's language.
+If a product distinction could reverse the advice, consult `product-model` first. Does “reorder” rebuild a basket or immediately charge someone? If still unknown, recommend how to verify it and ask one question about that difference. Hold only dependent commitments. Critique visible legibility now even if refund eligibility remains unknown.
 
-## Place the user on the map
+- A prescribed fix with no clear outcome calls for `/grill-problem`. A genuine trade-off for the user calls for `grilling`; an adoption dispute for `stakeholders`.
+- Check a claim with `evidence`; interpret a body of observations with `/synthesize`. Don't commission research to rediscover what they establish.
+- For an unanswered question, use `research-methods` to choose a method, `/plan-research` to design the study, or `desk-research` for an allowed external comparison.
+- Compare interventions with `/explore-solutions`, build a learning artifact with `prototype`, or inspect an existing artifact with `critique`. A screenshot can be enough to start a critique.
 
-Read available case context first. In blind work use only released inputs, never evaluator files, reference solutions or external searches.
-
-**First routing check, before the numbered flow:** If money, consent, eligibility, permissions, fulfillment or an ambiguous term could change a decision, consult `product-model` even without a brief. If permitted evidence settles it, continue routing without interviewing. Otherwise recommend only `product-model`, identify the consequential difference, ask one unresolved question and recommend how to verify it. Stop there. A missing brief never overrides this check. Do not block a cosmetic change on unrelated context.
-
-Otherwise ask at most two questions, one at a time, only if needed; recommend exactly one step:
-
-1. Is there a **problem** you understand, or a **request** someone handed you ("improve X", "add Y")?
-2. Does a `problems/<feature>/BRIEF.md` already exist for it?
-
-## The main flow: request → understood problem → tested solution
-
-1. **`/grill-problem`**: after the routing check, frame vague or solution-shaped requests without a brief. It produces `problems/<feature>/BRIEF.md`.
-2. **`/plan-research`**: once a brief exists with open questions or assumptions the decision rests on. It produces `RESEARCH-PLAN.md`, plus ready-to-send `requests/` and `guides/`.
-3. With evidence to interpret, use `/synthesize` → `OPPORTUNITIES.md`. For a missing external comparison use `desk-research` only if allowed.
-4. With a supported opportunity or explicit simulation, use `/explore-solutions` → `DECISIONS.md`. For a selected concept use `prototype`; for an existing flow to inspect use `critique`. A prototype is not a tested solution. Presentation and retrospective are still manual.
-
-## Primitives
-
-These hold the discipline; the skills above call them, and you can call them directly:
-
-- **`grilling`**: one question with a recommendation; facts are the agent's job and decisions are the user's.
-- **`evidence`**: label every claim about users as evidence or assumption, grade its strength, trace it to a source.
-- **`research-methods`**: which method answers which question, how deep to go for the stakes, and what to do without access to users.
-- **`stakeholders`**: who inside the company decides, what evidence moves them, and how they take part in the research.
+Explain why that move helps now. If nothing is blocking the requested work, don't prescribe a detour.
