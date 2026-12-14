@@ -6,9 +6,15 @@ disable-model-invocation: true
 
 # Explore solutions
 
-Would the problem remain if the interface stayed the same but the underlying rule or process changed? Use the supplied outcome and permitted evidence, not unreleased solutions. Answer in the user's language. For a decision record use `problems/<feature>/DECISIONS.md`. Follow Teresa Torres's opportunity solution tree: separate the outcome, opportunity, candidate solutions and assumption tests.
+1. Name the outcome and the problem the options serve, and ask what the user already has: a brief, evidence, options already considered or ruled out, and constraints. If no agreed problem exists, say so and recommend `/grill-problem` first.
+2. Call the Skill tool with "product-model". **Would the problem remain if the interface stayed the same but the underlying rule or process changed?** Find who acts next, what each option costs the business, and who it pushes aside. Ask how our own side of the step runs before blaming a delay or cost on another party.
+3. Generate options that differ in mechanism, not in styling: doing nothing, fixing the rule or process at its source, changing the interface, and giving people a control with a better default when they legitimately need different outcomes. Prefer correcting an unintended system behaviour at its source over asking people to manage it.
+4. For each option map the promise, decision, cost or obligation, affected parties, failure and recovery: when a person learns the consequence, what they can see, change or undo. Trace each choice to evidence or mark it a design hypothesis (Torres: outcome, opportunity, solutions, assumption tests).
+5. Recommend one option, what it sacrifices, and the evidence that would reverse the choice. Before proposing to collect that evidence, ask whether the user already has it. Keep unconfirmed rules conditional.
+6. Call the Skill tool with "grilling" for the one choice only the user can make. Distinguish a recommendation from approval.
 
-- Compare against doing nothing. Prefer correcting an unintended system behavior at its source over asking people to manage it. If people legitimately need different outcomes, compare controls with better defaults. Consult `product-model` if that distinction is unclear. Do not multiply cosmetic variants.
-- When comparing journeys, map the promise, decision, cost or obligation, affected parties, alternate path, failure and recovery. State what remains visible and editable, when a person learns the consequence, what they can undo and what cannot be changed. Trace each choice to evidence or mark it a design hypothesis.
-- Recommend one option, state what it sacrifices and what evidence would reverse the choice. Keep unconfirmed rules conditional. Ask one decision question when selection is needed; distinguish a recommendation from approval.
-- For a test design, predefine a neutral task, comparison, segment, primary metric with denominator and window, guardrail, stop condition and decision rule. If thresholds lack a baseline, flag them to settle before launch. Use `prototype` only if experiencing the interaction could change the choice. Never transfer published impact to a proposed design.
+Done when one option is recommended over doing nothing, its riskiest assumption is named, and the test that would reverse it is defined.
+
+For a test, predefine a neutral task, comparison, segment, primary metric with denominator and window, guardrail, stop condition and decision rule. Flag thresholds that lack a baseline. Use `prototype` only if experiencing the interaction could change the choice. Never transfer published impact to a proposed design.
+
+Keep the chat reply short: the options in one line each, the recommendation and what it sacrifices, and the one question. Put the full comparison in `problems/<feature>/DECISIONS.md`. Answer in the user's language.
