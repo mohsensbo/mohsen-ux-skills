@@ -1,0 +1,3 @@
+interface:
+  display_name: "Prototype"
+  short_description: "Build the smallest artifact that tests one question"

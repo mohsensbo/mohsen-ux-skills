@@ -11,10 +11,11 @@ disable-model-invocation: true
 3. Recommend the one move that closes the gap:
    - A prescribed fix with no clear outcome: `/whats-the-problem`.
    - Observations already collected but not interpreted: `/synthesize`. Don't commission research to rediscover what they establish.
-   - A question nothing they hold can answer: `/plan-research`, or `desk-research` for an allowed external comparison.
+   - A question nothing they hold can answer: `/plan-research`, `research-methods` when they only need to choose a method, or `desk-research` for an allowed external comparison.
    - An agreed problem with competing interventions: `/explore-solutions`.
    - An existing screen or flow to inspect: `critique`. A screenshot is enough to start.
    - A single claim to check: `evidence`. An adoption dispute: `stakeholders`.
+   - A plan or decision to stress-test before presenting it: `sparring`.
 4. Read the chosen skill's SKILL.md before describing it. Say why it helps now and what to bring to it.
 
 Done when the user has one next move, the reason it fits, and the material to start with. If nothing blocks the requested work, say so and don't prescribe a detour.

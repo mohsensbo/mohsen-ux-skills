@@ -12,10 +12,11 @@ You invoke this by typing `/ask-mohsen`; the agent won't reach for it on its own
 | --- | --- |
 | A requested feature or fix, and nobody has agreed what problem it solves | [whats-the-problem](whats-the-problem.md) |
 | Tickets, interviews, recordings or survey answers nobody has interpreted | [synthesize](synthesize.md) |
-| A decision needs an answer that nothing you hold can give | [plan-research](plan-research.md), or [desk-research](desk-research.md) for an external comparison |
+| A decision needs an answer that nothing you hold can give | [plan-research](plan-research.md); [research-methods](research-methods.md) if you only need to pick a method; [desk-research](desk-research.md) for an external comparison |
 | An agreed problem with competing ways to fix it | [explore-solutions](explore-solutions.md) |
 | An existing screen or flow to review | [critique](critique.md) |
 | One claim to check, or a team that won't adopt the findings | [evidence](evidence.md) or [stakeholders](stakeholders.md) |
+| A plan or decision to stress-test before you present it | [sparring](sparring.md) |
 
 If nothing blocks the work you asked for, it says so instead of prescribing a detour.
 

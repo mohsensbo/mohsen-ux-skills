@@ -1,0 +1,5 @@
+interface:
+  display_name: "Plan Research"
+  short_description: "Plan the smallest research that changes a decision"
+policy:
+  allow_implicit_invocation: false

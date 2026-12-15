@@ -37,6 +37,16 @@ Commands then appear as `/mohsen-ux:whats-the-problem`; type `/whats` and pick i
 </details>
 
 <details>
+<summary><strong>Codex</strong></summary>
+
+```sh
+codex plugin marketplace add mohsensbo/mohsen-ux-skills
+codex plugin add mohsen-ux@mohsen
+```
+
+</details>
+
+<details>
 <summary><strong>Any other agent, or editable files</strong></summary>
 
 ```sh

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Synthesize"
+  short_description: "Turn evidence into traceable opportunities"
+policy:
+  allow_implicit_invocation: false

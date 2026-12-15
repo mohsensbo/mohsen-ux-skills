@@ -1,0 +1,5 @@
+interface:
+  display_name: "Explore Solutions"
+  short_description: "Compare approaches and define a test"
+policy:
+  allow_implicit_invocation: false
