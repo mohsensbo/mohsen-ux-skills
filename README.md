@@ -94,7 +94,7 @@ Then it asked: is there already a reorder option, and how often is it used?
 
 **The request:** 55% of sign-ups are abandoned, and the manager wants user interviews.
 
-**Before:** in the same test, an earlier version of [`/ask-mohsen`](docs/ask-mohsen.md) went straight to planning a study.
+**Before:** in the same test, an earlier version of [`/ask-mohsen`](docs/ask-mohsen.md) recommended planning a study straight away.
 
 **After:** the current version first asked what the designer already had: 30 session recordings and 210 survey answers nobody had reviewed. It sent her to [`/synthesize`](docs/synthesize.md) to analyse them first.
 
@@ -120,7 +120,7 @@ Then it asked: is there already a reorder option, and how often is it used?
 
 **Before:** in the same test, an earlier version of [`/explore-solutions`](docs/explore-solutions.md) assumed the insurer caused the delay and recommended improving what the customer sees.
 
-**After:** the current version asked about our own team first. The wait averaged 14 hours and most orders arrived after 4pm: does the team submit claims after 4pm? In that scenario it sent them twice a day, while the insurer answered within ten minutes.
+**After:** the wait averaged 14 hours and most orders arrived after 4pm, so the current version asked: does our team submit claims after 4pm? In that simulation, the team sent them twice a day, and the insurer usually replied within ten minutes.
 
 **Why it matters:** a progress bar does not shorten the wait. The fix is how claims are sent, not the screen.
 

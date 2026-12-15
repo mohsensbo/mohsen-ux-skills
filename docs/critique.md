@@ -24,11 +24,11 @@ It also says what a static image cannot prove (interaction, comprehension, assis
 
 **The request:** "Our checkout: basket summary, then card, Apple Pay or cash on delivery, then a big green Pay button. The delivery fee appears only after tapping Pay. What do you think?"
 
-**The risk:** notes on colour and layout while the real problem goes unnamed.
+**The risk:** focusing on colour and layout and missing the late delivery fee.
 
-**With the skill** (test session): it named one problem that outweighs the rest: the price changes after the person commits. It rated how serious that is by what happens after the tap, from a charge the person never saw to a new total they can still back out of. It noted that "Pay" misleads someone paying cash on delivery, kept the screen's strengths, and said it judged from a description, not the screen.
+**With the skill** (test session): it noticed the customer taps "Pay" before knowing the full amount, and asked: is the money taken at once, or can the customer review the total and back out? It noted that "Pay" may confuse someone paying cash on delivery, and stated the page's strengths and the limits of judging it from a description.
 
-**Why it matters:** one finding can outweigh twenty small ones. It found that one first, and said what it could not know.
+**Why it matters:** the first thing to check is whether the customer pays an amount they never agreed to.
 
 ## It's working if
 

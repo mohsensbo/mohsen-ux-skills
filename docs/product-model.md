@@ -21,13 +21,13 @@ When a term or rule could reverse a decision, it replays one concrete episode fr
 
 ## Example
 
-**The request:** daily usage dropped, so send a daily reminder notification.
+**The request:** daily usage dropped, so send a reminder every day.
 
-**The risk:** judging success by app opens, which any notification will raise.
+**The risk:** judging success by app opens alone.
 
 **With the skill** (test session, called by [whats-the-problem](whats-the-problem.md)): the agent pointed out that the reminder could lift daily opens while hiding the real problem, and push people to switch off notifications that other important alerts depend on. It proposed measuring the core action people come to do, and watching notification opt-outs.
 
-**Why it matters:** the number would go up while the product gets worse.
+**Why it matters:** people may open the app more often without completing more of what they came to do.
 
 ## It's working if
 

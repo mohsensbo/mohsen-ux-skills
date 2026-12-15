@@ -14,7 +14,7 @@ Before judging the request, the agent follows it through the product: who acts a
 
 ## Example
 
-**The request:** repeat orders are low, so add a "reorder" button to the home screen.
+**The request:** repeat orders have dropped, so add a "reorder" button to the home screen.
 
 **The risk:** designing the button straight away.
 
@@ -23,11 +23,11 @@ Before judging the request, the agent follows it through the product: who acts a
 | Reading | What the button does |
 | --- | --- |
 | They come back but find rebuilding the basket tedious | Helps |
-| They never open the app again | Nothing; they never see it |
+| They don't come back to the app | Nothing; they never see it |
 
 Then it asked whether a reorder option already exists and how often it is used.
 
-**Why it matters:** if customers never come back, the button is wasted work. One question before designing reveals it.
+**Why it matters:** customers who don't come back to the app will never see the button.
 
 ## It's working if
 

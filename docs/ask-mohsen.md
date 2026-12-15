@@ -26,11 +26,11 @@ If nothing blocks the work you asked for, it says so instead of prescribing a de
 
 **The request:** 55% of sign-ups are abandoned, and the manager wants user interviews. Where to start?
 
-**Before:** in the same simulated test, an earlier version of this skill went straight to planning a study.
+**Before:** in the same simulation, the earlier version recommended starting with `plan-research`.
 
-**After:** the current version asked what the designer already had: 30 session recordings and 210 survey answers nobody had reviewed. It sent her to [synthesize](synthesize.md) first, and asked why an ID upload is required before a first booking, a rule that could change the advice.
+**After:** the current version asked what the designer already had: 30 session recordings and 210 survey answers nobody had reviewed. It sent her to [synthesize](synthesize.md) first.
 
-**Why it matters:** interviews take weeks. The answer may already be on file.
+**Why it matters:** reviewing existing evidence may save a round of interviews.
 
 ## It's working if
 

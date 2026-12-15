@@ -18,20 +18,20 @@ It treats the plan as a **decision tree**. It asks first about the decision that
 
 It recomputes what to ask after each answer. Silence is never agreement, and a yes accepts only the stated recommendation.
 
-## Common questions
-
-**It gave me a full list of every gap at once.**
-Unless you asked for that, it is the failure this skill exists to prevent: a report you nod through instead of decisions you make. Ask it to go one question at a time.
-
 ## Example
 
 **The request:** "My plan: a 29-riyal monthly subscription for free delivery, shown to everyone at checkout. Poke holes in it with me before I present it."
 
 **Before:** with the skill's earlier description, the agent did not use it, and returned every gap in one long report.
 
-**After:** it asked one question: what is the subscription for, more orders, recurring revenue or retention? It recommended one and explained why (the heaviest users subscribe first and pay less), then waited for the answer.
+**After:** in the trigger test, the agent asked one question: what is the subscription for? It recommended more orders, because the customers who order most may subscribe to save delivery fees without ordering more. Then it waited for the answer.
 
-**Why it matters:** a long report is easy to nod through. One question at a time makes you decide.
+**Why it matters:** the subscription's goal decides its price and who sees it.
+
+## Common questions
+
+**It gave me a full list of every gap at once.**
+Unless you asked for that, it is the failure this skill exists to prevent: a report you nod through instead of decisions you make. Ask it to go one question at a time.
 
 ## It's working if
 

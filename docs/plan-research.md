@@ -20,7 +20,7 @@ Before any session, it fixes which result leads to which action, and what an inc
 
 **The risk:** testing ease of use again. The page had already passed a usability test, and the complaints were about an unexpected charge.
 
-**With the skill** (simulated session): it moved the study to whether people understand that the subscription renews and charges automatically. It also found a policy problem no wording could fix: under that example's terms, anyone subscribing on the 29th could never cancel before the first charge.
+**With the skill** (simulated session): it tested whether subscribers understand the automatic renewal and when they are charged. It also flagged a possible policy problem: someone subscribing on 29 November might already have missed the cancellation deadline for the 1 December renewal.
 
 **Why it matters:** the page could pass another ease-of-use test while the complaints continue.
 
