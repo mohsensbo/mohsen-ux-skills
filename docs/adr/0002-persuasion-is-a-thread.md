@@ -23,6 +23,6 @@ Each orchestrator gains one stakeholder step. The readout stops being a reveal: 
 
 The principle stands; the mechanism changed when the user-invoked skills were rebuilt around observed failures:
 
-- Orchestrators no longer call `stakeholders` at every stage. `whats-the-problem` and `plan-research` call for it when adoption hinges on an objection, and `ask-mohsen` routes adoption disputes to it. A mandatory step added length without changing what the agent did in test sessions.
+- Orchestrators no longer call `stakeholders` at every stage. `whats-the-problem` and `plan-research` call for it when adoption hinges on an objection, and `ask-mohsen` routes adoption disputes to it.
 - `make-the-case` was not built. No session has yet reached the point where assembling a readout was the blocking step.
 - The library holds 13 skills. The cap is not a goal; a skill is added only for an observed failure.
