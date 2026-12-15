@@ -67,43 +67,62 @@ This guide writes commands as `/name`. In Claude Code, type `/mohsen-ux:name` if
 
 ## Why these skills exist
 
-The examples below come from test sessions where a person played the designer and answered only from a facts sheet written beforehand.
+AI agents are fast, and they often do exactly what they are told. In product design, building the wrong thing quickly can cost weeks of work that does not solve the problem.
 
-### #1: The agent builds what was asked, not what is needed
+Four examples from test sessions (simulated: a person answered only from facts written beforehand).
+
+### #1: You ask for a button, it designs a button
 
 > "People don't want to buy a quarter-inch drill. They want a quarter-inch hole!"
 >
 > Theodore Levitt, as quoted by Clayton Christensen and colleagues (2005)
 
-**The problem.** A manager asks for a "reorder" button on the home screen because repeat orders are low. An agent designs the button.
+**The request:** customers don't reorder, so add a "reorder" button to the home screen.
 
-**The fix** is [`/whats-the-problem`](docs/whats-the-problem.md). Given that request, the agent separated customers who never come back from customers who come back and struggle to rebuild their basket, and pointed out that the button only helps the second group. Before asking for any data, it asked whether the order history already has a reorder option and how often people use it.
+**The risk:** designing the button straight away.
 
-### #2: The agent asks for research you don't need
+**With [`/whats-the-problem`](docs/whats-the-problem.md):** the agent first asked why customers don't reorder. There are two possibilities:
 
-**The problem.** A designer said 55% of sign-ups were abandoned and the manager wanted interviews. An earlier version of the router sent them straight to planning a study.
+- They come back but find rebuilding their basket tedious: the button helps.
+- They never come back: they will never see the button, and the problem is elsewhere.
 
-**The fix** is to ask what already exists. [`/ask-mohsen`](docs/ask-mohsen.md) asked first, learned there were 30 unwatched session recordings and 210 unread survey answers, and sent the designer to [`/synthesize`](docs/synthesize.md): reviewing that material first would show whether new interviews were still needed. When research is needed, [`/plan-research`](docs/plan-research.md) asks **what would we do differently if the answer were the opposite?** On a subscription page whose usability test had passed, it moved the study from ease of use to whether people understand the automatic renewal, and found that anyone subscribing on the 29th could never cancel before the first charge.
+Then it asked: is there already a reorder option, and how often is it used?
 
-### #3: The agent believes the loudest evidence
+**Why it matters:** if the second reading is true, the button is wasted work. One question before designing reveals it.
+
+### #2: It plans new research when the answer is already on file
+
+**The request:** 55% of sign-ups are abandoned, and the manager wants user interviews.
+
+**Before:** in the same test, an earlier version of [`/ask-mohsen`](docs/ask-mohsen.md) went straight to planning a study.
+
+**After:** the current version first asked what the designer already had: 30 session recordings and 210 survey answers nobody had reviewed. It sent her to [`/synthesize`](docs/synthesize.md) to analyse them first.
+
+**Why it matters:** interviews take weeks. The answer may already sit in data nobody has opened.
+
+### #3: It believes the loudest complaint
 
 > "What you see is all there is."
 >
 > Daniel Kahneman, *Thinking, Fast and Slow*
 
-**The problem.** Seven angry delivery tickets and a product manager convinced the couriers are to blame. The tickets were picked because they were the angriest.
+**The request:** the product manager blames couriers for late deliveries and wants a live courier map. He brings seven angry tickets.
 
-**The fix** is [`/synthesize`](docs/synthesize.md) with [`evidence`](docs/evidence.md). The agent tested each theme by removing the most persuasive example, found that orders in one region roll over to the next day while the app still promises "today", and lowered its confidence once it learned how the tickets were chosen. Told that 60% of delay tickets came from that region, it asked for one more number: if the region is 20% of orders, its complaints run at three times its share, which is worth checking; if it is 60%, the region shows no excess of its own.
+**The risk:** summarising the tickets and confirming the need for a map.
 
-### #4: The number goes up and the product gets worse
+**With [`/synthesize`](docs/synthesize.md):** the agent reread the tickets and noticed most came from one region, where afternoon orders roll over to the next day while the app tells customers "today". Once it learned the tickets were picked for being the angriest, it called the finding a hypothesis to check, not a fact.
 
-> "When a measure becomes a target, it ceases to be a good measure."
->
-> Marilyn Strathern, on Goodhart's law
+**Why it matters:** a map does not fix this. Those orders never left for delivery.
 
-**The problem.** Insured customers cancel 35% of orders while waiting for insurance approval. The product manager wants a progress bar with an estimated time. An agent compared progress bars.
+### #4: It decorates the problem instead of fixing it
 
-**The fix** is [`product-model`](docs/product-model.md), called by [`/explore-solutions`](docs/explore-solutions.md), which traces who acts after the user and where the business gains or loses. The agent asked how our own side of the approval runs before blaming the insurer. From a 14-hour average wait and most orders arriving after 4pm, it inferred that someone stops working overnight, and asked whether the team submits claims after 4pm. In that scenario it did not: claims went out in two batches a day, while the insurer answered within ten minutes. No progress bar fixes that.
+**The request:** insured customers cancel 35% of orders while waiting for insurance approval. The product manager wants a progress bar to reassure them.
+
+**Before:** in the same test, an earlier version of [`/explore-solutions`](docs/explore-solutions.md) assumed the insurer caused the delay and recommended improving what the customer sees.
+
+**After:** the current version asked about our own team first. The wait averaged 14 hours and most orders arrived after 4pm: does the team submit claims after 4pm? In that scenario it sent them twice a day, while the insurer answered within ten minutes.
+
+**Why it matters:** a progress bar does not shorten the wait. The fix is how claims are sent, not the screen.
 
 ## Reference
 
