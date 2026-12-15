@@ -69,7 +69,7 @@ The examples below come from test sessions where a person played the designer an
 
 > "People don't want to buy a quarter-inch drill. They want a quarter-inch hole!"
 >
-> Theodore Levitt
+> Leo McGinneva, as quoted by Theodore Levitt
 
 **The problem.** A manager asks for a "reorder" button on the home screen because repeat orders are low. An agent designs the button.
 

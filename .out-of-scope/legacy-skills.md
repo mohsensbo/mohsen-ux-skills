@@ -1,5 +1,5 @@
-# Reusing the older local skills
+# Depending on skills from outside this repo
 
 **Rejected**, 2026-10-15.
 
-Older skills on Mohsen's machine (impeccable, ux-writing, rtl-arabic-ui, ui-inspiration-library, jtbd-research, and others) were tried about a year ago and did not work. They don't follow the Matt Pocock style either. No skill in this repo calls, routes to, or depends on them. If a need they covered comes back (UI copy, RTL), it gets built here, from an observed failure.
+No skill in this repo calls, routes to, or depends on a skill that lives elsewhere. Each skill here is written for this library's invocation model and changes only from a failure observed in a session. If a need comes up that another library covers (UI copy, right-to-left layouts), it is built here from an observed failure, or left to that library.

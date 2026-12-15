@@ -4,7 +4,7 @@
 
 ## Context
 
-UX schools disagree mainly on *how much* research is enough, not on *what* good practice is. Debbie Levitt argues against cutting research corners; Nielsen Norman Group accepts heuristic reviews and ~5-user tests as sufficient for many cases. Mixing them inside one skill produces inconsistent advice.
+UX schools disagree mainly on *how much* research is enough, not on *what* good practice is. Some practitioners, such as Debbie Levitt, put the emphasis on thorough research before committing; Nielsen Norman Group shows that heuristic reviews and small usability tests of about five users are enough for many questions. Mixing them inside one skill produces inconsistent advice.
 
 ## Decision
 
