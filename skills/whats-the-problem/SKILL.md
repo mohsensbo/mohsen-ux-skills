@@ -4,7 +4,7 @@ description: Find the real problem behind a request or a prescribed solution bef
 disable-model-invocation: true
 ---
 
-# Grill the problem
+# What's the problem
 
 1. Call the Skill tool with "product-model". Follow the request through the product before judging it: who acts after the user, what each party can refuse or run out of, and where the outcome actually counts.
 2. Call the Skill tool with "evidence". Sort what is observed from what is claimed, and which claim the request leans on.

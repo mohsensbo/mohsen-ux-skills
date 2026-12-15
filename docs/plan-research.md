@@ -1,0 +1,25 @@
+## What it does
+
+`plan-research` plans the smallest research that can change a decision, from a five-minute usability task to a full study with guides and recruitment requests. It starts from the decision, not the method, and asks: **what would we do differently if the answer were the opposite?** If nothing would change, or what you already hold settles it, it says more research would not help and stops.
+
+## When to reach for it
+
+You invoke this by typing `/plan-research`; the agent won't reach for it on its own. Reach for it when a decision needs an answer that nothing you hold can give. If you already have tickets, recordings or interviews nobody has read, use [synthesize](synthesize.md) first.
+
+## Testing the riskiest assumption
+
+The study targets the uncertain assumption whose failure would cost the most, which is often not the one in the request. Asked for a usability test of a subscription page that had already passed one, it moved the study to whether people understand the automatic renewal and charge, because that is where the complaints came from, and found a policy problem the wording could not fix: anyone subscribing on the 29th could never cancel before the first charge.
+
+Before any session, it fixes which result leads to which action, and what an inconclusive result would mean.
+
+## It's working if
+
+- It asks what studies, tickets or analytics you already have before designing anything.
+- It names one riskiest assumption and explains why that one.
+- It picks participants by the situations that could produce different answers, not by who is easy to reach.
+- The plan contains a table from result to action.
+- It never sends invitations, recruits or triggers real transactions on its own.
+
+## Where it fits
+
+A chain step after [whats-the-problem](whats-the-problem.md), alongside [synthesize](synthesize.md). It calls [product-model](product-model.md) to decide who belongs in the sample and [research-methods](research-methods.md) to choose the method. [ask-mohsen](ask-mohsen.md) routes you if you are unsure.

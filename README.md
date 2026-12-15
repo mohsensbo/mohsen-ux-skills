@@ -1,6 +1,6 @@
 <p>
   <a href="https://mohsenbaomar.com">
-    <img alt="UX Skills for Real Designers, by Mohsen Baomar" src="docs/assets/banner.png" width="738">
+    <img alt="UX Skills for Real Designers, by Mohsen Baomar" src=".github/assets/banner.png" width="738">
   </a>
 </p>
 
@@ -63,13 +63,13 @@ The examples below come from test sessions where a person played the designer an
 
 **The problem.** A manager asks for a "reorder" button on the home screen because repeat orders are low. An agent designs the button.
 
-**The fix** is [`/whats-the-problem`](skills/whats-the-problem/SKILL.md). Given that request, the agent separated customers who never come back from customers who come back and struggle to rebuild their basket, and pointed out that the button only helps the second group. Before asking for any data, it asked whether the order history already has a reorder option and how often people use it.
+**The fix** is [`/whats-the-problem`](docs/whats-the-problem.md). Given that request, the agent separated customers who never come back from customers who come back and struggle to rebuild their basket, and pointed out that the button only helps the second group. Before asking for any data, it asked whether the order history already has a reorder option and how often people use it.
 
 ### #2: The agent asks for research you don't need
 
 **The problem.** A designer said 55% of sign-ups were abandoned and the manager wanted interviews. An earlier version of the router sent them straight to planning a study.
 
-**The fix** is to ask what already exists. [`/ask-mohsen`](skills/ask-mohsen/SKILL.md) asked first, learned there were 30 unwatched session recordings and 210 unread survey answers, and sent the designer to [`/synthesize`](skills/synthesize/SKILL.md): new interviews would rediscover what was already on file. When research is needed, [`/plan-research`](skills/plan-research/SKILL.md) asks **what would we do differently if the answer were the opposite?** On a subscription page whose usability test had passed, it moved the study from ease of use to whether people understand the automatic renewal, and found that anyone subscribing on the 29th could never cancel before the first charge.
+**The fix** is to ask what already exists. [`/ask-mohsen`](docs/ask-mohsen.md) asked first, learned there were 30 unwatched session recordings and 210 unread survey answers, and sent the designer to [`/synthesize`](docs/synthesize.md): new interviews would rediscover what was already on file. When research is needed, [`/plan-research`](docs/plan-research.md) asks **what would we do differently if the answer were the opposite?** On a subscription page whose usability test had passed, it moved the study from ease of use to whether people understand the automatic renewal, and found that anyone subscribing on the 29th could never cancel before the first charge.
 
 ### #3: The agent believes the loudest evidence
 
@@ -79,7 +79,7 @@ The examples below come from test sessions where a person played the designer an
 
 **The problem.** Seven angry delivery tickets and a product manager convinced the couriers are to blame. The tickets were picked because they were the angriest.
 
-**The fix** is [`/synthesize`](skills/synthesize/SKILL.md) with [`evidence`](skills/evidence/SKILL.md). The agent tested each theme by removing the most persuasive example, found that orders in one region roll over to the next day while the app still promises "today", and lowered its confidence once it learned how the tickets were chosen. Told that 60% of delay tickets came from that region, it asked for one more number: if the region is 20% of orders, its complaints run at three times its share; if it is 60%, there is no signal.
+**The fix** is [`/synthesize`](docs/synthesize.md) with [`evidence`](docs/evidence.md). The agent tested each theme by removing the most persuasive example, found that orders in one region roll over to the next day while the app still promises "today", and lowered its confidence once it learned how the tickets were chosen. Told that 60% of delay tickets came from that region, it asked for one more number: if the region is 20% of orders, its complaints run at three times its share; if it is 60%, there is no signal.
 
 ### #4: The number goes up and the product gets worse
 
@@ -89,7 +89,7 @@ The examples below come from test sessions where a person played the designer an
 
 **The problem.** Insured customers cancel 35% of orders while waiting for insurance approval. The product manager wants a progress bar with an estimated time. An agent compared progress bars.
 
-**The fix** is [`product-model`](skills/product-model/SKILL.md), called by [`/explore-solutions`](skills/explore-solutions/SKILL.md), which traces who acts after the user and where the business gains or loses. The agent asked how our own side of the approval runs before blaming the insurer. From a 14-hour average wait and most orders arriving after 4pm, it inferred that someone stops working overnight, and asked whether the team submits claims after 4pm. In that scenario it did not: claims went out in two batches a day, while the insurer answered within ten minutes. No progress bar fixes that.
+**The fix** is [`product-model`](docs/product-model.md), called by [`/explore-solutions`](docs/explore-solutions.md), which traces who acts after the user and where the business gains or loses. The agent asked how our own side of the approval runs before blaming the insurer. From a 14-hour average wait and most orders arriving after 4pm, it inferred that someone stops working overnight, and asked whether the team submits claims after 4pm. In that scenario it did not: claims went out in two batches a day, while the insurer answered within ten minutes. No progress bar fixes that.
 
 ## Reference
 
@@ -99,30 +99,30 @@ Each user-invoked skill asks what you already have, keeps its chat reply short, 
 
 **User-invoked**
 
-- **[ask-mohsen](skills/ask-mohsen/SKILL.md)**: Not sure where to start? Describe the situation and get one next command, why it fits, and what to bring.
-- **[whats-the-problem](skills/whats-the-problem/SKILL.md)**: Find the real problem behind a request or a prescribed solution, the one question that changes it, and the cheapest check. Writes `BRIEF.md`.
-- **[plan-research](skills/plan-research/SKILL.md)**: Plan the smallest research that can change a decision: the riskiest assumption, the method, who to observe, and which result leads to which action. Writes `RESEARCH-PLAN.md`.
-- **[synthesize](skills/synthesize/SKILL.md)**: Turn tickets, interviews, recordings or survey answers into traceable opportunities, with the rival explanation and the next check. Writes `OPPORTUNITIES.md`.
-- **[explore-solutions](skills/explore-solutions/SKILL.md)**: Compare options that differ in mechanism, recommend one with what it sacrifices, and define the test that would reverse it. Writes `DECISIONS.md`.
+- **[ask-mohsen](docs/ask-mohsen.md)**: Not sure where to start? Describe the situation and get one next command, why it fits, and what to bring.
+- **[whats-the-problem](docs/whats-the-problem.md)**: Find the real problem behind a request or a prescribed solution, the one question that changes it, and the cheapest check. Writes `BRIEF.md`.
+- **[plan-research](docs/plan-research.md)**: Plan the smallest research that can change a decision: the riskiest assumption, the method, who to observe, and which result leads to which action. Writes `RESEARCH-PLAN.md`.
+- **[synthesize](docs/synthesize.md)**: Turn tickets, interviews, recordings or survey answers into traceable opportunities, with the rival explanation and the next check. Writes `OPPORTUNITIES.md`.
+- **[explore-solutions](docs/explore-solutions.md)**: Compare options that differ in mechanism, recommend one with what it sacrifices, and define the test that would reverse it. Writes `DECISIONS.md`.
 
 **Model-invoked**
 
-- **[product-model](skills/product-model/SKILL.md)**: Trace who acts after the user, what each party can refuse, and where the business gains or loses, so a metric that moves is not mistaken for a better outcome.
-- **[evidence](skills/evidence/SKILL.md)**: Separate what was observed from what was claimed, and trace every claim to its source.
-- **[sparring](skills/sparring/SKILL.md)**: A sparring partner for your decisions: one question at a time, each with a recommendation, keeping facts apart from decisions.
-- **[research-methods](skills/research-methods/SKILL.md)**: Which method answers which question, how deep to go given the stakes, and what to do without access to users.
-- **[stakeholders](skills/stakeholders/SKILL.md)**: Bring decision-makers into the research so they adopt it (Tomer Sharon).
-- **[desk-research](skills/desk-research/SKILL.md)**: Compare external patterns and competitors, and state what they cannot tell you about your own users.
-- **[prototype](skills/prototype/SKILL.md)**: Match fidelity to uncertainty and verify interactive paths, including recovery.
-- **[critique](skills/critique/SKILL.md)**: Inspect a flow against its intended decision, product rules, accessibility and recovery.
+- **[product-model](docs/product-model.md)**: Trace who acts after the user, what each party can refuse, and where the business gains or loses, so a metric that moves is not mistaken for a better outcome.
+- **[evidence](docs/evidence.md)**: Separate what was observed from what was claimed, and trace every claim to its source.
+- **[sparring](docs/sparring.md)**: A sparring partner for your decisions: one question at a time, each with a recommendation, keeping facts apart from decisions.
+- **[research-methods](docs/research-methods.md)**: Which method answers which question, how deep to go given the stakes, and what to do without access to users.
+- **[stakeholders](docs/stakeholders.md)**: Bring decision-makers into the research so they adopt it (Tomer Sharon).
+- **[desk-research](docs/desk-research.md)**: Compare external patterns and competitors, and state what they cannot tell you about your own users.
+- **[prototype](docs/prototype.md)**: Match fidelity to uncertainty and verify interactive paths, including recovery.
+- **[critique](docs/critique.md)**: Inspect a flow against its intended decision, product rules, accessibility and recovery.
 
 ## Philosophy
 
 - **Small and composable.** Each skill does one job; none of them owns your whole process.
 - **Each skill fixes a failure we actually saw.** Nothing is built for a hypothetical problem.
 - **Teach judgement, not paperwork.** Ask what would change the recommendation. A conversation can supply the same context as a file.
-- **Rigour matches risk.** Research depth follows the cost of being wrong ([ADR 0001](docs/adr/0001-rigor-matches-risk.md)).
-- **Persuasion is a thread, not a stage.** Involve decision-makers where their participation changes adoption ([ADR 0002](docs/adr/0002-persuasion-is-a-thread.md)).
+- **Rigour matches risk.** Research depth follows the cost of being wrong ([ADR 0001](.agents/adr/0001-rigor-matches-risk.md)).
+- **Persuasion is a thread, not a stage.** Involve decision-makers where their participation changes adoption ([ADR 0002](.agents/adr/0002-persuasion-is-a-thread.md)).
 
 ## Status
 
