@@ -10,9 +10,19 @@ You invoke this by typing `/plan-research`; the agent won't reach for it on its 
 
 ## Testing the riskiest assumption
 
-The study targets the uncertain assumption whose failure would cost the most, which is often not the one in the request. In a simulated session, asked for a usability test of a subscription page that had already passed one, it moved the study to whether people understand the automatic renewal and charge, because that is where the complaints came from, and found a policy problem the wording could not fix: under that example's terms, anyone subscribing on the 29th could never cancel before the first charge.
+The study targets the uncertain assumption whose failure would cost the most, which is often not the one in the request.
 
 Before any session, it fixes which result leads to which action, and what an inconclusive result would mean.
+
+## Example
+
+**The request:** plan a usability test for the new subscription page.
+
+**The risk:** testing ease of use again. The page had already passed a usability test, and the complaints were about an unexpected charge.
+
+**With the skill** (simulated session): it moved the study to whether people understand that the subscription renews and charges automatically. It also found a policy problem no wording could fix: under that example's terms, anyone subscribing on the 29th could never cancel before the first charge.
+
+**Why it matters:** the page could pass another ease-of-use test while the complaints continue.
 
 ## It's working if
 

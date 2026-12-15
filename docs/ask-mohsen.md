@@ -2,7 +2,7 @@
 
 ## What it does
 
-`ask-mohsen` tells you which command to run next on a product problem, and why. It asks what you already have before it recommends anything, because material nobody has analysed yet is not missing evidence: thirty unwatched session recordings call for synthesis first, which shows whether new interviews are still needed.
+`ask-mohsen` tells you which command to run next on a product problem, and why. It asks what you already have before it recommends anything, because material nobody has analysed yet is not missing evidence.
 
 ## When to reach for it
 
@@ -21,6 +21,16 @@ You invoke this by typing `/ask-mohsen`; the agent won't reach for it on its own
 | A plan or decision to stress-test before you present it | [sparring](sparring.md) |
 
 If nothing blocks the work you asked for, it says so instead of prescribing a detour.
+
+## Example
+
+**The request:** 55% of sign-ups are abandoned, and the manager wants user interviews. Where to start?
+
+**Before:** in the same simulated test, an earlier version of this skill went straight to planning a study.
+
+**After:** the current version asked what the designer already had: 30 session recordings and 210 survey answers nobody had reviewed. It sent her to [synthesize](synthesize.md) first, and asked why an ID upload is required before a first booking, a rule that could change the advice.
+
+**Why it matters:** interviews take weeks. The answer may already be on file.
 
 ## It's working if
 

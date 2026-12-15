@@ -10,7 +10,7 @@ Type `/critique`, or the agent reaches for it when you share a screen or flow an
 
 ## See, predict, change, recover
 
-Before every commitment in a flow, it asks what the person can see, predict, change and recover. That is how a delivery fee that only appears after tapping "Pay" becomes a finding rather than a style note. Each issue is rated by consequence:
+Before every commitment in a flow, it asks what the person can see, predict, change and recover. Each issue is rated by consequence:
 
 | Severity | Means |
 | --- | --- |
@@ -19,6 +19,16 @@ Before every commitment in a flow, it asks what the person can see, predict, cha
 | Minor | Recoverable friction |
 
 It also says what a static image cannot prove (interaction, comprehension, assistive technology) and what needs testing with users.
+
+## Example
+
+**The request:** "Our checkout: basket summary, then card, Apple Pay or cash on delivery, then a big green Pay button. The delivery fee appears only after tapping Pay. What do you think?"
+
+**The risk:** notes on colour and layout while the real problem goes unnamed.
+
+**With the skill** (test session): it named one problem that outweighs the rest: the price changes after the person commits. It rated how serious that is by what happens after the tap, from a charge the person never saw to a new total they can still back out of. It noted that "Pay" misleads someone paying cash on delivery, kept the screen's strengths, and said it judged from a description, not the screen.
+
+**Why it matters:** one finding can outweigh twenty small ones. It found that one first, and said what it could not know.
 
 ## It's working if
 

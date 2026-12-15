@@ -12,14 +12,22 @@ You invoke this by typing `/whats-the-problem`; the agent won't reach for it on 
 
 Before judging the request, the agent follows it through the product: who acts after the user, what each party can refuse or run out of, and where the outcome actually counts for the customer and the business. Then it sets the leading explanation against a credible rival and names the observation that would tell them apart.
 
-A request for a reorder button because repeat orders are low has at least two readings:
+## Example
+
+**The request:** repeat orders are low, so add a "reorder" button to the home screen.
+
+**The risk:** designing the button straight away.
+
+**With the skill** (test session): the agent first asked why customers don't reorder.
 
 | Reading | What the button does |
 | --- | --- |
-| Customers come back but struggle to rebuild their basket | Helps |
-| Customers never open the app again | Nothing; they never see it |
+| They come back but find rebuilding the basket tedious | Helps |
+| They never open the app again | Nothing; they never see it |
 
-The cheapest check that separates them is the one it recommends, after asking what you have already seen.
+Then it asked whether a reorder option already exists and how often it is used.
+
+**Why it matters:** if customers never come back, the button is wasted work. One question before designing reveals it.
 
 ## It's working if
 

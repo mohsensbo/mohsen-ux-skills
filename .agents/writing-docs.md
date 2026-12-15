@@ -13,6 +13,7 @@ Keep this order. `What it does`, `When to reach for it` and `Where it fits` appe
 - **What it does.** The skill's one-sentence job, then the single fact that makes it behave differently from the obvious default, as plain prose.
 - **When to reach for it.** Invocation mode ("You invoke this by typing `/name`; the agent won't reach for it on its own" or "Type `/name`, or the agent reaches for it when a task fits"), then the trigger boundary. Where a sibling is confusable, a table: situation → skill.
 - **Free-form middle.** One or two short sections in the skill's own vocabulary that surface its leading idea.
+- **Example** (`## مثال` in Arabic). Only when a session shows the skill at work. Four labelled parts: **The request**; **Before** (the earlier skill version in the same test) or, when no comparison was run, **The risk** (what could go wrong, never a claim about untested agents); **After** or **With the skill**, naming the session type; **Why it matters** in one line. Omit the section rather than invent an example.
 - **Common questions.** Only questions actually observed (sessions, issues, changelog), sharpest first. Omit the heading when there are none; never pad.
 - **It's working if.** Signals the reader can check in their own session without opening `SKILL.md`.
 - **Where it fits.** Its role (entry point, discipline called by entry points, standalone), the one or two neighbours that matter with a reason, and a pointer to [ask-mohsen](../docs/ask-mohsen.md).

@@ -12,12 +12,20 @@ You invoke this by typing `/synthesize`; the agent won't reach for it on its own
 
 Every theme faces one test: **what remains true if the most persuasive example is removed?** A pattern that only one angry ticket carries is not a pattern. The skill also asks how the material was selected, because the angriest tickets overstate whatever made people angriest, and it lowers its confidence when selection explains the pattern.
 
-It then asks what else you hold before proposing new collection. In a simulated session, told that 60% of delay tickets came from one region, it asked for one more number, that region's share of orders:
+## Example
+
+**The request:** the product manager blames couriers for late deliveries and wants a live courier map. He brings seven angry tickets and four interviews.
+
+**Before:** in the same simulated test, an earlier version asked how the tickets were chosen, but not what else the designer had, and proposed hand-coding a new sample of 100 tickets.
+
+**After:** the current version asked first whether there were order logs or other data. Told that 60% of delay tickets came from one region, it asked for one more number:
 
 | Region's share of orders | What 60% of tickets means |
 | --- | --- |
 | 20% | Complaints at three times its share: worth checking |
 | 60% | Complaints in proportion: no excess for this region |
+
+**Why it matters:** one number you may already have can replace days of manual coding.
 
 ## It's working if
 

@@ -17,7 +17,15 @@ It does not produce five variants of the same screen. The options it weighs are 
 - **Change the interface**: when how information is shown or used is part of the problem.
 - **Give people a control with a better default**: when people legitimately need different outcomes.
 
-In a simulated session, asked for a progress bar for orders waiting on insurance approval, it asked how our own side of the approval runs before blaming the insurer, and, from the waiting times, asked whether claims sat overnight before anyone sent them. If they did, a progress bar would only decorate a delay the business itself causes.
+## Example
+
+**The request:** insured customers cancel 35% of orders while waiting for insurance approval. The product manager wants a progress bar.
+
+**Before:** in the same simulated test, an earlier version assumed the insurer caused the delay and recommended improving what the customer sees.
+
+**After:** the current version asked about our own team first. The wait averaged 14 hours and most orders arrived after 4pm: does the team submit claims after 4pm? In that scenario it sent them twice a day, while the insurer answered within ten minutes.
+
+**Why it matters:** a progress bar does not shorten the wait. The fix is how claims are sent, not the screen.
 
 ## It's working if
 

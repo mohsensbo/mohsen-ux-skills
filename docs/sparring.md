@@ -23,6 +23,16 @@ It recomputes what to ask after each answer. Silence is never agreement, and a y
 **It gave me a full list of every gap at once.**
 Unless you asked for that, it is the failure this skill exists to prevent: a report you nod through instead of decisions you make. Ask it to go one question at a time.
 
+## Example
+
+**The request:** "My plan: a 29-riyal monthly subscription for free delivery, shown to everyone at checkout. Poke holes in it with me before I present it."
+
+**Before:** with the skill's earlier description, the agent did not use it, and returned every gap in one long report.
+
+**After:** it asked one question: what is the subscription for, more orders, recurring revenue or retention? It recommended one and explained why (the heaviest users subscribe first and pay less), then waited for the answer.
+
+**Why it matters:** a long report is easy to nod through. One question at a time makes you decide.
+
 ## It's working if
 
 - Unless you explicitly ask it to group independent questions, it starts with one question and a recommendation with its reason, and waits for your answer before anything that depends on it.

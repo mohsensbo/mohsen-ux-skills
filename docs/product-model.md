@@ -19,6 +19,16 @@ Type `/product-model`, or the agent reaches for it when someone proposes changin
 
 When a term or rule could reverse a decision, it replays one concrete episode from promise to fulfilment and changes one condition at a time, asking: what could look identical on screen but mean something different to the customer or the business?
 
+## Example
+
+**The request:** daily usage dropped, so send a daily reminder notification.
+
+**The risk:** judging success by app opens, which any notification will raise.
+
+**With the skill** (test session, called by [whats-the-problem](whats-the-problem.md)): the agent pointed out that the reminder could lift daily opens while hiding the real problem, and push people to switch off notifications that other important alerts depend on. It proposed measuring the core action people come to do, and watching notification opt-outs.
+
+**Why it matters:** the number would go up while the product gets worse.
+
 ## It's working if
 
 - It names parties beyond the user and what each can refuse.
