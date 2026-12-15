@@ -9,7 +9,7 @@ disable-model-invocation: true
 1. Name the next decision the user faces, then ask what they already have: a brief, recordings, tickets, survey answers, analytics, a prototype or screenshots. **Material nobody has analysed yet is not missing evidence.** Before recommending new research, ask whether it already exists.
 2. If a product distinction could reverse the advice, call the Skill tool with "product-model". Does "reorder" rebuild a basket or immediately charge someone? If it is still unknown, ask that one question.
 3. Recommend the one move that closes the gap:
-   - A prescribed fix with no clear outcome: `/grill-problem`.
+   - A prescribed fix with no clear outcome: `/whats-the-problem`.
    - Observations already collected but not interpreted: `/synthesize`. Don't commission research to rediscover what they establish.
    - A question nothing they hold can answer: `/plan-research`, or `desk-research` for an allowed external comparison.
    - An agreed problem with competing interventions: `/explore-solutions`.

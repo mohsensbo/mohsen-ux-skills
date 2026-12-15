@@ -39,7 +39,7 @@
 |---|---|---|
 | طلب غامض، مثل "حسّنوا الهدايا" | المرحلة 1 | الوضع الطبيعي |
 | عندك بيانات أو شكاوي أو ملاحظات مقابلات جاهزة | المرحلة 4، `synthesize` | الأدلة موجودة، الناقص تحليلها |
-| شاشة موجودة شكلها فيها مشكلة | المرحلة 6، `critique` | الملاحظات تتحول لأسئلة في `grill-problem` إذا طلعت المشكلة أكبر من الشاشة |
+| شاشة موجودة شكلها فيها مشكلة | المرحلة 6، `critique` | الملاحظات تتحول لأسئلة في `whats-the-problem` إذا طلعت المشكلة أكبر من الشاشة |
 | مخاطرة منخفضة، تعديل صغير | مراجعة التعديل مباشرة | عمق البحث على قد المخاطرة |
 
 **القاعدة:** المراحل مو خطوات إجبارية. الموجّه `ask-mohsen` يحدد لك من وين تدخل، حسب المعلومة الناقصة وأثرها. إذا كان «إعادة الطلب» قد يعني خصمًا مباشرًا بدل تعبئة السلة، نفحص القاعدة قبل اقتراح التأكيد، لا قبل نقد وضوح الخط.
@@ -76,7 +76,7 @@
 | Skill | قطع عند الحاجة | تسليم محتمل | الحالة |
 |---|---|---|---|
 | `ask-mohsen` | موجّه يقول لك من وين تبدأ | — | ✅ |
-| `grill-problem` | sparring + evidence + stakeholders + product-model | `BRIEF.md` و `STAKEHOLDERS.md` | ✅ |
+| `whats-the-problem` | sparring + evidence + stakeholders + product-model | `BRIEF.md` و `STAKEHOLDERS.md` | ✅ |
 | `plan-research` | sparring + research-methods + evidence + stakeholders | `RESEARCH-PLAN.md` | ✅ |
 | `synthesize` | evidence + product-model | `OPPORTUNITIES.md` | V2 · قيد الاختبار |
 | `explore-solutions` | sparring + prototype + evidence | `DECISIONS.md` | V2 · قيد الاختبار |
@@ -92,7 +92,7 @@
 
 ### ملاحظات من مراجعتي للخريطة
 
-- **قاعدة "عمق البحث على قد المخاطرة"** انتقلت من `grill-problem` إلى `research-methods`، عشان تبقى في مكان واحد. و `grill-problem` صار يسجّل مستوى المخاطرة بس.
+- **قاعدة "عمق البحث على قد المخاطرة"** انتقلت من `whats-the-problem` إلى `research-methods`، عشان تبقى في مكان واحد. و `whats-the-problem` صار يسجّل مستوى المخاطرة بس.
 - **طلبات البيانات والأسئلة للزملاء**، مثل `DATA-REQUEST.md` في الهدايا، جزء من مخرجات `plan-research`، مو skill لحالها.
 - **الأفكار المرفوضة** نسجّلها في `.out-of-scope/` مثل Matt، عشان ما نرجع نناقشها كل مرة.
 
@@ -108,7 +108,7 @@ Mohsen-Skills-Playground/
     ├── PRODUCT.md       ← product-model
     ├── MY-TASKS.md      ← plan-research
     ├── PROTOTYPE.md     ← prototype
-    ├── BRIEF.md         ← grill-problem
+    ├── BRIEF.md         ← whats-the-problem
     ├── STAKEHOLDERS.md  ← stakeholders (يكبر مع كل مرحلة)
     ├── RESEARCH-PLAN.md ← plan-research
     ├── evidence/        ← أنت و desk-research

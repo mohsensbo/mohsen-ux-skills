@@ -1,5 +1,5 @@
 ---
-name: grill-problem
+name: whats-the-problem
 description: Find the real problem behind a request or a prescribed solution before anyone designs or researches it.
 disable-model-invocation: true
 ---

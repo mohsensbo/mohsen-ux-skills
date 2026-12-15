@@ -1,0 +1,26 @@
+{
+  "name": "mohsen",
+  "owner": {
+    "name": "Mohsen Baomar",
+    "url": "https://github.com/mohsensbo"
+  },
+  "description": "Mohsen Baomar's UX and product design skills, as an installable Claude Code plugin.",
+  "plugins": [
+    {
+      "name": "mohsen-ux",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Agent skills that make an AI agent think like a product designer: frame the real problem, plan the smallest useful research, synthesize evidence, and compare solutions.",
+      "category": "design",
+      "keywords": [
+        "ux",
+        "product-design",
+        "ux-research",
+        "design",
+        "skills",
+        "synthesis",
+        "problem-framing"
+      ]
+    }
+  ]
+}

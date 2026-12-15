@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Is my request in scope?
+    url: https://github.com/mohsensbo/mohsen-ux-skills/blob/main/CONTRIBUTING.md
+    about: The bar every issue must clear.

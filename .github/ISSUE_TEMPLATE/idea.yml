@@ -1,0 +1,38 @@
+name: Idea
+description: A change to an existing skill, grounded in a failure you saw. One change per issue.
+labels: [enhancement, needs-triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        An idea stays open only if it clears both parts of the bar in [CONTRIBUTING.md](https://github.com/mohsensbo/mohsen-ux-skills/blob/main/CONTRIBUTING.md): an **observed failure** in a real session, and a fit with the philosophy (not ruled out in [`.out-of-scope/`](https://github.com/mohsensbo/mohsen-ux-skills/tree/main/.out-of-scope)).
+  - type: checkboxes
+    id: read-scope
+    attributes:
+      label: Before filing
+      options:
+        - label: I read CONTRIBUTING.md and checked `.out-of-scope/`.
+          required: true
+        - label: This issue is about one change.
+          required: true
+  - type: input
+    id: skill
+    attributes:
+      label: Skill
+      description: Which existing skill this changes.
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: What went wrong
+      description: The real session where the skill fell short. What you asked, what it did, and why that was a problem. Include agent and model.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Proposed change
+      description: The smallest change that fixes it. Describe it; don't paste a rewritten SKILL.md.
+    validations:
+      required: true

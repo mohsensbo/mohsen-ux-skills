@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Explore solutions
 
-1. Name the outcome and the problem the options serve, and ask what the user already has: a brief, evidence, options already considered or ruled out, and constraints. If no agreed problem exists, say so and recommend `/grill-problem` first.
+1. Name the outcome and the problem the options serve, and ask what the user already has: a brief, evidence, options already considered or ruled out, and constraints. If no agreed problem exists, say so and recommend `/whats-the-problem` first.
 2. Call the Skill tool with "product-model". **Would the problem remain if the interface stayed the same but the underlying rule or process changed?** Find who acts next, what each option costs the business, and who it pushes aside. Ask how our own side of the step runs before blaming a delay or cost on another party.
 3. Generate options that differ in mechanism, not in styling: doing nothing, fixing the rule or process at its source, changing the interface, and giving people a control with a better default when they legitimately need different outcomes. Prefer correcting an unintended system behaviour at its source over asking people to manage it.
 4. For each option map the promise, decision, cost or obligation, affected parties, failure and recovery: when a person learns the consequence, what they can see, change or undo. Trace each choice to evidence or mark it a design hypothesis (Torres: outcome, opportunity, solutions, assumption tests).

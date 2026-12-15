@@ -1,69 +1,125 @@
-# Mohsen UX Skills
+# UX Skills For Real Designers
 
-Agent skills for real UX and product design work, modeled on [mattpocock/skills](https://github.com/mattpocock/skills).
+Agent skills that make an AI agent think like a product designer, not take orders like one.
+
+Ask an agent for a feature and it builds the feature. Ask it for research and it plans interviews. It rarely asks what the request is for, what you already know, or what the change costs someone else. Frameworks that try to fix this hand the agent a long process to follow, and the thinking gets lost in the paperwork.
+
+These skills are small and composable. Each one teaches a judgement a good designer makes, and each exists because an agent got that judgement wrong in a real session. They work with any model. Adapt them, and make them your own.
+
+## Installation
+
+### 1. Get the skills
+
+<details open>
+<summary><strong>Claude Code</strong></summary>
+
+```sh
+claude plugin marketplace add mohsensbo/mohsen-ux-skills
+claude plugin install mohsen-ux@mohsen
+```
+
+Or, inside Claude Code 2.1.275 or later:
+
+```
+/plugin install mohsen-ux --marketplace mohsensbo/mohsen-ux-skills
+```
+
+Commands then appear as `/mohsen-ux:whats-the-problem`; type `/whats` and pick it.
+
+</details>
+
+<details>
+<summary><strong>Any other agent, or editable files</strong></summary>
+
+```sh
+npx skills@latest add mohsensbo/mohsen-ux-skills  # choose your agent when asked
+```
+
+Or copy the `skills/` folder into your project's `.claude/skills/`, or `~/.claude/skills/` to use them everywhere.
+
+</details>
+
+### 2. Start with `/ask-mohsen`
+
+Describe your situation. It asks what you already have and tells you which command to run next.
+
+## Why these skills exist
+
+The examples below come from test sessions where a person played the designer and answered only from a facts sheet written beforehand.
+
+### #1: The agent builds what was asked, not what is needed
+
+> "People don't want to buy a quarter-inch drill. They want a quarter-inch hole!"
+>
+> Theodore Levitt
+
+**The problem.** A manager asks for a "reorder" button on the home screen because repeat orders are low. An agent designs the button.
+
+**The fix** is [`/whats-the-problem`](skills/whats-the-problem/SKILL.md). Given that request, the agent separated customers who never come back from customers who come back and struggle to rebuild their basket, and pointed out that the button only helps the second group. Before asking for any data, it asked whether the order history already has a reorder option and how often people use it.
+
+### #2: The agent asks for research you don't need
+
+**The problem.** A designer said 55% of sign-ups were abandoned and the manager wanted interviews. An earlier version of the router sent them straight to planning a study.
+
+**The fix** is to ask what already exists. [`/ask-mohsen`](skills/ask-mohsen/SKILL.md) asked first, learned there were 30 unwatched session recordings and 210 unread survey answers, and sent the designer to [`/synthesize`](skills/synthesize/SKILL.md): new interviews would rediscover what was already on file. When research is needed, [`/plan-research`](skills/plan-research/SKILL.md) asks **what would we do differently if the answer were the opposite?** On a subscription page whose usability test had passed, it moved the study from ease of use to whether people understand the automatic renewal, and found that anyone subscribing on the 29th could never cancel before the first charge.
+
+### #3: The agent believes the loudest evidence
+
+> "What you see is all there is."
+>
+> Daniel Kahneman, *Thinking, Fast and Slow*
+
+**The problem.** Seven angry delivery tickets and a product manager convinced the couriers are to blame. The tickets were picked because they were the angriest.
+
+**The fix** is [`/synthesize`](skills/synthesize/SKILL.md) with [`evidence`](skills/evidence/SKILL.md). The agent tested each theme by removing the most persuasive example, found that orders in one region roll over to the next day while the app still promises "today", and lowered its confidence once it learned how the tickets were chosen. Told that 60% of delay tickets came from that region, it asked for one more number: if the region is 20% of orders, its complaints run at three times its share; if it is 60%, there is no signal.
+
+### #4: The number goes up and the product gets worse
+
+> "When a measure becomes a target, it ceases to be a good measure."
+>
+> Marilyn Strathern, on Goodhart's law
+
+**The problem.** Insured customers cancel 35% of orders while waiting for insurance approval. The product manager wants a progress bar with an estimated time. An agent compared progress bars.
+
+**The fix** is [`product-model`](skills/product-model/SKILL.md), called by [`/explore-solutions`](skills/explore-solutions/SKILL.md), which traces who acts after the user and where the business gains or loses. The agent asked how our own side of the approval runs before blaming the insurer. From a 14-hour average wait and most orders arriving after 4pm, it inferred that someone stops working overnight, and asked whether the team submits claims after 4pm. In that scenario it did not: claims went out in two batches a day, while the insurer answered within ten minutes. No progress bar fixes that.
+
+## Reference
+
+These split on one axis: who can invoke them. **User-invoked** skills run only when you type them; their job is to orchestrate. **Model-invoked** skills can be called by you or reached for by the agent when the task fits; they hold the reusable discipline. A user-invoked skill calls model-invoked ones, never another user-invoked one.
+
+Each user-invoked skill asks what you already have, keeps its chat reply short, and writes the full reasoning to `problems/<feature>/`. A typical path: `/whats-the-problem` → `/synthesize` or `/plan-research` → `/explore-solutions`. "I don't know" is a useful answer. Facts are the agent's job; decisions stay with you.
+
+**User-invoked**
+
+- **[ask-mohsen](skills/ask-mohsen/SKILL.md)**: Not sure where to start? Describe the situation and get one next command, why it fits, and what to bring.
+- **[whats-the-problem](skills/whats-the-problem/SKILL.md)**: Find the real problem behind a request or a prescribed solution, the one question that changes it, and the cheapest check. Writes `BRIEF.md`.
+- **[plan-research](skills/plan-research/SKILL.md)**: Plan the smallest research that can change a decision: the riskiest assumption, the method, who to observe, and which result leads to which action. Writes `RESEARCH-PLAN.md`.
+- **[synthesize](skills/synthesize/SKILL.md)**: Turn tickets, interviews, recordings or survey answers into traceable opportunities, with the rival explanation and the next check. Writes `OPPORTUNITIES.md`.
+- **[explore-solutions](skills/explore-solutions/SKILL.md)**: Compare options that differ in mechanism, recommend one with what it sacrifices, and define the test that would reverse it. Writes `DECISIONS.md`.
+
+**Model-invoked**
+
+- **[product-model](skills/product-model/SKILL.md)**: Trace who acts after the user, what each party can refuse, and where the business gains or loses, so a metric that moves is not mistaken for a better outcome.
+- **[evidence](skills/evidence/SKILL.md)**: Separate what was observed from what was claimed, and trace every claim to its source.
+- **[sparring](skills/sparring/SKILL.md)**: A sparring partner for your decisions: one question at a time, each with a recommendation, keeping facts apart from decisions.
+- **[research-methods](skills/research-methods/SKILL.md)**: Which method answers which question, how deep to go given the stakes, and what to do without access to users.
+- **[stakeholders](skills/stakeholders/SKILL.md)**: Bring decision-makers into the research so they adopt it (Tomer Sharon).
+- **[desk-research](skills/desk-research/SKILL.md)**: Compare external patterns and competitors, and state what they cannot tell you about your own users.
+- **[prototype](skills/prototype/SKILL.md)**: Match fidelity to uncertainty and verify interactive paths, including recovery.
+- **[critique](skills/critique/SKILL.md)**: Inspect a flow against its intended decision, product rules, accessibility and recovery.
 
 ## Philosophy
 
 - **Small and composable.** Each skill does one job; none of them owns your whole process.
-- **Each skill fixes a failure we actually hit.** No skill is built for a hypothetical problem.
-- **Teach judgment, not paperwork.** Ask what would change the recommendation. Use expert methods where they distinguish options. A conversation can supply the same context as a file.
-- **Rigor matches risk.** Research depth follows the cost of being wrong (see [ADR 0001](docs/adr/0001-rigor-matches-risk.md)).
-- **Persuasion is a thread, not a stage.** Involve decision-makers where their participation changes adoption (see [ADR 0002](docs/adr/0002-persuasion-is-a-thread.md)).
-- **Facts are the agent's job; decisions are yours.**
-
-## How to use
-
-Start every piece of work by typing one of five commands. Each one asks what you already have before it does anything, calls the supporting skills itself, keeps its chat reply short, and writes the full reasoning to a file under `problems/<feature>/`.
-
-| Type | When | Bring | You get |
-|---|---|---|---|
-| `/ask-mohsen` | You don't know where to start | The situation and whatever you already hold | One next command, why it fits, and what to bring to it |
-| `/grill-problem` | Someone asked for a feature or fix and nobody has agreed the problem | The request and who asked | A framing, the one question that changes it, and the cheapest check (`BRIEF.md`) |
-| `/plan-research` | A decision needs an answer nothing you hold can give | The decision and existing studies, tickets, analytics | The riskiest assumption, the method, who to observe, and which result leads to which action (`RESEARCH-PLAN.md`) |
-| `/synthesize` | You have tickets, interviews, recordings or survey answers nobody has interpreted | The material and how it was selected | Traceable opportunities, the rival explanation, and the next check (`OPPORTUNITIES.md`) |
-| `/explore-solutions` | The problem is agreed and there are competing ways to fix it | The problem, constraints and options already considered | Options that differ in mechanism, one recommendation with what it sacrifices, and the test that would reverse it (`DECISIONS.md`) |
-
-A typical path: `/grill-problem` → `/synthesize` or `/plan-research` → `/explore-solutions`. Answer the agent's questions from what you actually know; "I don't know" is a useful answer. Facts are the agent's job, decisions stay with you.
-
-## Skills
-
-The five commands above are invoked only by you. The rest are disciplines the commands call, and the agent may also use them on its own.
-
-| Skill | Invoked by | What it does |
-|---|---|---|
-| [`ask-mohsen`](skills/ask-mohsen/SKILL.md) | you | Router: tells you where to start |
-| [`grill-problem`](skills/grill-problem/SKILL.md) | you | Finds the real problem behind a request or prescribed solution |
-| [`plan-research`](skills/plan-research/SKILL.md) | you | Plans the smallest research that can change a decision |
-| [`synthesize`](skills/synthesize/SKILL.md) | you | Turns evidence into traceable opportunities and competing explanations |
-| [`explore-solutions`](skills/explore-solutions/SKILL.md) | you | Compares materially different approaches and defines a test |
-| [`product-model`](skills/product-model/SKILL.md) | you or the agent | Traces who acts next, what each party can refuse, and where the business gains or loses |
-| [`evidence`](skills/evidence/SKILL.md) | you or the agent | Separates observed from claimed; traces claims to sources |
-| [`sparring`](skills/sparring/SKILL.md) | you or the agent | A sparring partner for your decisions: one question at a time, with a recommendation; facts vs decisions |
-| [`research-methods`](skills/research-methods/SKILL.md) | you or the agent | Which method for which question, depth by stakes, research without user access |
-| [`stakeholders`](skills/stakeholders/SKILL.md) | you or the agent | Brings decision-makers into the research so they adopt it (Tomer Sharon) |
-| [`desk-research`](skills/desk-research/SKILL.md) | you or the agent | Compares external patterns and their limits |
-| [`prototype`](skills/prototype/SKILL.md) | you or the agent | Matches fidelity to uncertainty and verifies interactive paths |
-| [`critique`](skills/critique/SKILL.md) | you or the agent | Inspects decisions, accessibility and recovery against evidence |
-
-The entry commands were tested in simulated sessions on Opus, where a person answers only from a facts file written beforehand; every change answers a failure observed in a session. Gap register: [docs/V2.md](docs/V2.md).
-
-The full map of planned skills is in [docs/MAP.md](docs/MAP.md).
-
-## Install
-
-Copy the `skills/` folder into your project's `.claude/skills/` (or `~/.claude/skills/` to use it everywhere), then start with `/ask-mohsen`.
-
-```sh
-git clone https://github.com/<you>/mohsen-ux-skills
-cp -R mohsen-ux-skills/skills/* your-project/.claude/skills/
-```
-
-Inside this repo the skills are already linked under `.claude/skills/`.
+- **Each skill fixes a failure we actually saw.** Nothing is built for a hypothetical problem.
+- **Teach judgement, not paperwork.** Ask what would change the recommendation. A conversation can supply the same context as a file.
+- **Rigour matches risk.** Research depth follows the cost of being wrong ([ADR 0001](docs/adr/0001-rigor-matches-risk.md)).
+- **Persuasion is a thread, not a stage.** Involve decision-makers where their participation changes adoption ([ADR 0002](docs/adr/0002-persuasion-is-a-thread.md)).
 
 ## Status
 
-Early. The entry commands were refined in simulated sessions, not yet in sustained real work. If a skill reasons badly on your problem, open an issue with what you asked, what it did, and what a good designer would have done.
+Early. The user-invoked skills were refined in simulated sessions on Opus, not yet in sustained real work. If a skill reasons badly on your problem, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Credits and license
 
-MIT, see [LICENSE](LICENSE). `sparring` is adapted from Matt Pocock's `grilling` skill (MIT); see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+MIT, see [LICENSE](LICENSE). `sparring` is adapted from Matt Pocock's `grilling` skill in [mattpocock/skills](https://github.com/mattpocock/skills), whose structure this repo follows; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
