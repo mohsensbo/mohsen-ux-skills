@@ -62,7 +62,7 @@
 
 | Skill | وظيفتها | الحالة |
 |---|---|---|
-| `grilling` | سؤال واحد في كل مرة، مع توصية لكل سؤال. جمع المعلومات شغل الـ agent، والقرار حقك | ✅ موجودة |
+| `sparring` | سؤال واحد في كل مرة، مع توصية لكل سؤال. جمع المعلومات شغل الـ agent، والقرار حقك | ✅ موجودة |
 | `evidence` | قواعد التعامل مع الأدلة: نفصل الدليل عن الافتراض، ونحدد قوة كل دليل (مباشر، أو غير مباشر، أو رأي)، وكل insight لازم يرجع لمصدره. والمستخدمين المولّدين بالـ AI ما يُعتبرون دليل | ✅ موجودة |
 | `product-model` | قواعد المنتج والأطراف والتزاماتهم واختلاف الرحلات وأثر ذلك على القرار | V2 · قيد الاختبار |
 | `research-methods` | مرجع طرق البحث: كل طريقة وش السؤال اللي تجاوبه، وكم تكلّف، ووش البديل إذا ما فيه وصول للمستخدمين. وفيه ملفات تفصيلية للمقابلات (Mom Test) والاستبيانات وتحليل المنافسين | ✅ موجودة |
@@ -76,10 +76,10 @@
 | Skill | قطع عند الحاجة | تسليم محتمل | الحالة |
 |---|---|---|---|
 | `ask-mohsen` | موجّه يقول لك من وين تبدأ | — | ✅ |
-| `grill-problem` | grilling + evidence + stakeholders + product-model | `BRIEF.md` و `STAKEHOLDERS.md` | ✅ |
-| `plan-research` | grilling + research-methods + evidence + stakeholders | `RESEARCH-PLAN.md` | ✅ |
+| `grill-problem` | sparring + evidence + stakeholders + product-model | `BRIEF.md` و `STAKEHOLDERS.md` | ✅ |
+| `plan-research` | sparring + research-methods + evidence + stakeholders | `RESEARCH-PLAN.md` | ✅ |
 | `synthesize` | evidence + product-model | `OPPORTUNITIES.md` | V2 · قيد الاختبار |
-| `explore-solutions` | grilling + prototype + evidence | `DECISIONS.md` | V2 · قيد الاختبار |
+| `explore-solutions` | sparring + prototype + evidence | `DECISIONS.md` | V2 · قيد الاختبار |
 | `make-the-case` | evidence + stakeholders | عرض لكل صاحب مصلحة: المشكلة، والدليل، والتوصية، وتكلفة إننا ما نسوي شي | ⬜ |
 | `retro` | — | تعديلات على الـ skills نفسها | ⬜ |
 

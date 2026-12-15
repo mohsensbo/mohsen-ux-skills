@@ -17,4 +17,4 @@ Done when every opportunity traces to its sources and states the observation tha
 
 Keep the chat reply short: the strongest supported opportunity, the main rival explanation, and the next action. Put the full synthesis in `problems/<feature>/OPPORTUNITIES.md`. Route scope changes to a dated brief addendum for approval. In a simulation, allow provisional exploration, never a claim of validation.
 
-Call the Skill tool with "grilling" only when a human choice blocks the next action.
+Call the Skill tool with "sparring" only when a human choice blocks the next action.

@@ -1,5 +1,5 @@
 ---
-name: grilling
+name: sparring
 description: Stress-test a problem, plan or design when a human choice changes what happens next.
 ---
 

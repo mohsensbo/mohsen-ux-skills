@@ -11,7 +11,7 @@ disable-model-invocation: true
 3. Prioritise the uncertain assumption whose failure would cost the most (Torres and Bland). State which result favours which action, and what an inconclusive result would mean.
 4. Call the Skill tool with "research-methods". Pick the least costly credible observation that tells the competing explanations apart.
 5. Choose participants by the situations that could produce different answers, not by who is available. Test expectations where they form. For a wording question, observe an unaided task and how people check the outcome, not which label they prefer. If the action affects someone else, check their grasp of audience and timing **before** they commit, in an isolated simulation. Never trigger real transactions, publication or notifications.
-6. Call the Skill tool with "grilling" for the one unresolved choice that changes the study. Otherwise proceed conditionally on known constraints.
+6. Call the Skill tool with "sparring" for the one unresolved choice that changes the study. Otherwise proceed conditionally on known constraints.
 
 Done when the study names the decision, the assumption it tests, who and what to observe, and which result leads to which action.
 
