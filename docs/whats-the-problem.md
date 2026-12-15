@@ -1,3 +1,5 @@
+**English** | [العربية](ar/whats-the-problem.md)
+
 ## What it does
 
 `whats-the-problem` finds the problem behind a request before anyone designs or researches it. It treats the requested feature as a hypothesis, not a constraint: if we delivered exactly what was asked and nothing improved, what would still be wrong?

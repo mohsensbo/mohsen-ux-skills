@@ -1,3 +1,5 @@
+**English** | [العربية](ar/product-model.md)
+
 ## What it does
 
 `product-model` follows a proposed change one step past the metric it moves: who acts after the user, what each party can refuse or run out of, and where the business gains or loses. It exists because evidence that users want something does not show the product can deliver it, and a change that lifts one number can hide a loss.

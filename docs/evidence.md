@@ -1,3 +1,5 @@
+**English** | [العربية](ar/evidence.md)
+
 ## What it does
 
 `evidence` holds the rules for what we know about users. Its one question is: **what is the strongest claim this source actually supports?** A source can support half a sentence and leave the rest an assumption, and the skill says which half.

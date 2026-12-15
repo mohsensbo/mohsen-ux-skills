@@ -1,10 +1,12 @@
+**English** | [العربية](ar/stakeholders.md)
+
 ## What it does
 
-`stakeholders` gets research adopted by the people inside the company whose agreement or work the outcome needs. It follows Tomer Sharon's *It's Our Research*: stakeholders take part in the research, so the findings are theirs. A decision-maker who first meets the findings in a final presentation defends their position instead.
+`stakeholders` helps involve the people inside the company whose agreement or work the outcome needs. It builds on the idea in Tomer Sharon's *It's Our Research* that stakeholders who take part in the research are more likely to adopt its findings than those who first meet them in a final presentation.
 
 ## When to reach for it
 
-Type `/stakeholders`, or the agent reaches for it when people inside the company must agree, when planning who sees the research, or when someone asks how to convince a team. The entry commands call it when adoption hinges on an objection.
+Type `/stakeholders`, or the agent reaches for it when people inside the company must agree, when planning who sees the research, or when someone asks how to convince a team. `whats-the-problem` and `plan-research` point to it when an objection threatens adoption.
 
 ## Would better evidence settle it?
 
@@ -26,4 +28,4 @@ It opens with stakeholder interviews: what each person believes, what would chan
 
 ## Where it fits
 
-A discipline the entry commands call when adoption is at risk; it keeps `problems/<feature>/STAKEHOLDERS.md` for ongoing coordination. See [ask-mohsen](ask-mohsen.md) for the map.
+A discipline that `whats-the-problem` and `plan-research` point to when adoption is at risk; it keeps `problems/<feature>/STAKEHOLDERS.md` for ongoing coordination. See [ask-mohsen](ask-mohsen.md) for the map.

@@ -23,3 +23,7 @@ Keep this order. `What it does`, `When to reach for it` and `Where it fits` appe
 - Never name the author or attribute opinions. Name the method's source where the skill uses it (Braun and Clarke, Tomer Sharon).
 - Examples come from sessions and describe what the agent did. Never present a simulated session as real-world validation.
 - Branches go in a table or a list, never a paragraph.
+
+## Arabic pages
+
+Each page has an Arabic counterpart at `docs/ar/<skill-name>.md`, opened with a language switcher (`[English](../<name>.md) | **العربية**`; the English page links back to `ar/<name>.md`). Write simple Modern Standard Arabic that any Arabic reader understands, not a regional dialect. Keep skill names, commands and file names in English; a short gloss in everyday words is fine where it helps (`sparring`: «التحشير»). Translate meaning, not word order, and never add a claim the English page does not make.

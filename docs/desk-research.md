@@ -1,3 +1,5 @@
+**English** | [العربية](ar/desk-research.md)
+
 ## What it does
 
 `desk-research` compares how other products handle the same task, and states what that comparison cannot tell you. A pattern that recurs across competitors does not prove it works, and it is never evidence about your own users. The skill's question is: **what difference would make this pattern fail here?**

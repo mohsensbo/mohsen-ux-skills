@@ -1,3 +1,5 @@
+**English** | [العربية](ar/plan-research.md)
+
 ## What it does
 
 `plan-research` plans the smallest research that can change a decision, from a five-minute usability task to a full study with guides and recruitment requests. It starts from the decision, not the method, and asks: **what would we do differently if the answer were the opposite?** If nothing would change, or what you already hold settles it, it says more research would not help and stops.
@@ -8,7 +10,7 @@ You invoke this by typing `/plan-research`; the agent won't reach for it on its 
 
 ## Testing the riskiest assumption
 
-The study targets the uncertain assumption whose failure would cost the most, which is often not the one in the request. Asked for a usability test of a subscription page that had already passed one, it moved the study to whether people understand the automatic renewal and charge, because that is where the complaints came from, and found a policy problem the wording could not fix: anyone subscribing on the 29th could never cancel before the first charge.
+The study targets the uncertain assumption whose failure would cost the most, which is often not the one in the request. In a simulated session, asked for a usability test of a subscription page that had already passed one, it moved the study to whether people understand the automatic renewal and charge, because that is where the complaints came from, and found a policy problem the wording could not fix: under that example's terms, anyone subscribing on the 29th could never cancel before the first charge.
 
 Before any session, it fixes which result leads to which action, and what an inconclusive result would mean.
 
@@ -17,8 +19,8 @@ Before any session, it fixes which result leads to which action, and what an inc
 - It asks what studies, tickets or analytics you already have before designing anything.
 - It names one riskiest assumption and explains why that one.
 - It picks participants by the situations that could produce different answers, not by who is easy to reach.
-- The plan contains a table from result to action.
-- It never sends invitations, recruits or triggers real transactions on its own.
+- The plan states what you will do with each possible result.
+- It never sends invitations or recruits on its own, and its tests never trigger real transactions, publication or notifications.
 
 ## Where it fits
 

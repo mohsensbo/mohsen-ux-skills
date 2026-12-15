@@ -1,5 +1,5 @@
 name: Bug
-description: A skill reasoned badly or did the wrong thing in a real session. One problem per issue.
+description: A skill reasoned badly or did the wrong thing in a real session or a controlled simulation. One problem per issue.
 labels: [bug, needs-triage]
 body:
   - type: markdown

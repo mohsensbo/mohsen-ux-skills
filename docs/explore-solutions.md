@@ -1,3 +1,5 @@
+**English** | [العربية](ar/explore-solutions.md)
+
 ## What it does
 
 `explore-solutions` compares ways to fix an agreed problem that differ in how they work, not in how they look, recommends one, and defines the test that would reverse the choice. It always asks whether the problem would remain if the interface stayed the same but the underlying rule or process changed.
@@ -11,11 +13,11 @@ You invoke this by typing `/explore-solutions`; the agent won't reach for it on 
 It does not produce five variants of the same screen. The options it weighs are of different kinds:
 
 - **Do nothing**: the baseline every option must beat.
-- **Fix the rule or process at its source**: often the cheapest and least visible.
-- **Change the interface**: what was usually requested.
+- **Fix the rule or process at its source**: when the fault lies there.
+- **Change the interface**: when how information is shown or used is part of the problem.
 - **Give people a control with a better default**: when people legitimately need different outcomes.
 
-Asked for a progress bar for orders waiting on insurance approval, it asked how our own side of the approval runs before blaming the insurer, and, from the waiting times, asked whether claims sat overnight before anyone sent them. If they did, a progress bar would only decorate a delay the business itself causes.
+In a simulated session, asked for a progress bar for orders waiting on insurance approval, it asked how our own side of the approval runs before blaming the insurer, and, from the waiting times, asked whether claims sat overnight before anyone sent them. If they did, a progress bar would only decorate a delay the business itself causes.
 
 ## It's working if
 

@@ -4,15 +4,17 @@
   </a>
 </p>
 
+**English** | [العربية](README.ar.md)
+
 # UX Skills For Real Designers
 
-Agent skills that make an AI agent think like a product designer, not take orders like one.
+Agent skills that make an AI agent think like a product designer before it builds what it was asked for.
 
 For designers, researchers and product managers, and for anyone who has to decide what to build: founders, engineers building their own product, or a team handed a feature request.
 
 Ask an agent for a feature and it builds the feature. Ask it for research and it plans interviews. It rarely asks what the request is for, what you already know, or what the change costs someone else. Frameworks that try to fix this hand the agent a long process to follow, and the thinking gets lost in the paperwork.
 
-These skills are small and composable. Each one teaches a judgement a good designer makes, and each exists because an agent got that judgement wrong in a real session. They work with any model. Adapt them, and make them your own.
+These skills are small and composable. Each one teaches a judgement a good designer makes, and each was written or changed after an agent got that judgement wrong in a session, real or simulated. They are written to be model-agnostic and have been tried with Claude and in Codex. Adapt them, and make them your own.
 
 ## Installation
 
@@ -61,6 +63,8 @@ Or copy the `skills/` folder into your project's `.claude/skills/`, or `~/.claud
 
 Describe your situation. It asks what you already have and tells you which command to run next.
 
+This guide writes commands as `/name`. In Claude Code, type `/mohsen-ux:name` if you installed the plugin, or `/name` if you copied the skills. In Codex, type `$name` or pick the skill from `/skills`.
+
 ## Why these skills exist
 
 The examples below come from test sessions where a person played the designer and answered only from a facts sheet written beforehand.
@@ -69,7 +73,7 @@ The examples below come from test sessions where a person played the designer an
 
 > "People don't want to buy a quarter-inch drill. They want a quarter-inch hole!"
 >
-> Leo McGinneva, as quoted by Theodore Levitt
+> Theodore Levitt, as quoted by Clayton Christensen and colleagues (2005)
 
 **The problem.** A manager asks for a "reorder" button on the home screen because repeat orders are low. An agent designs the button.
 
@@ -79,7 +83,7 @@ The examples below come from test sessions where a person played the designer an
 
 **The problem.** A designer said 55% of sign-ups were abandoned and the manager wanted interviews. An earlier version of the router sent them straight to planning a study.
 
-**The fix** is to ask what already exists. [`/ask-mohsen`](docs/ask-mohsen.md) asked first, learned there were 30 unwatched session recordings and 210 unread survey answers, and sent the designer to [`/synthesize`](docs/synthesize.md): new interviews would rediscover what was already on file. When research is needed, [`/plan-research`](docs/plan-research.md) asks **what would we do differently if the answer were the opposite?** On a subscription page whose usability test had passed, it moved the study from ease of use to whether people understand the automatic renewal, and found that anyone subscribing on the 29th could never cancel before the first charge.
+**The fix** is to ask what already exists. [`/ask-mohsen`](docs/ask-mohsen.md) asked first, learned there were 30 unwatched session recordings and 210 unread survey answers, and sent the designer to [`/synthesize`](docs/synthesize.md): reviewing that material first would show whether new interviews were still needed. When research is needed, [`/plan-research`](docs/plan-research.md) asks **what would we do differently if the answer were the opposite?** On a subscription page whose usability test had passed, it moved the study from ease of use to whether people understand the automatic renewal, and found that anyone subscribing on the 29th could never cancel before the first charge.
 
 ### #3: The agent believes the loudest evidence
 
@@ -89,7 +93,7 @@ The examples below come from test sessions where a person played the designer an
 
 **The problem.** Seven angry delivery tickets and a product manager convinced the couriers are to blame. The tickets were picked because they were the angriest.
 
-**The fix** is [`/synthesize`](docs/synthesize.md) with [`evidence`](docs/evidence.md). The agent tested each theme by removing the most persuasive example, found that orders in one region roll over to the next day while the app still promises "today", and lowered its confidence once it learned how the tickets were chosen. Told that 60% of delay tickets came from that region, it asked for one more number: if the region is 20% of orders, its complaints run at three times its share; if it is 60%, there is no signal.
+**The fix** is [`/synthesize`](docs/synthesize.md) with [`evidence`](docs/evidence.md). The agent tested each theme by removing the most persuasive example, found that orders in one region roll over to the next day while the app still promises "today", and lowered its confidence once it learned how the tickets were chosen. Told that 60% of delay tickets came from that region, it asked for one more number: if the region is 20% of orders, its complaints run at three times its share, which is worth checking; if it is 60%, the region shows no excess of its own.
 
 ### #4: The number goes up and the product gets worse
 
@@ -105,13 +109,13 @@ The examples below come from test sessions where a person played the designer an
 
 These split on one axis: who can invoke them. **User-invoked** skills run only when you type them; their job is to orchestrate. **Model-invoked** skills can be called by you or reached for by the agent when the task fits; they hold the reusable discipline. A user-invoked skill calls model-invoked ones, never another user-invoked one.
 
-Each user-invoked skill asks what you already have, keeps its chat reply short, and writes the full reasoning to `problems/<feature>/`. A typical path: `/whats-the-problem` → `/synthesize` or `/plan-research` → `/explore-solutions`. "I don't know" is a useful answer. Facts are the agent's job; decisions stay with you.
+Each user-invoked skill asks what you already have and keeps its chat reply short. Apart from `ask-mohsen`, which only routes, they save the full reasoning under `problems/<feature>/` when they produce a written output. A typical path: `/whats-the-problem` → `/synthesize` or `/plan-research` → `/explore-solutions`. "I don't know" is a useful answer. Facts are the agent's job; decisions stay with you.
 
 **User-invoked**
 
 - **[ask-mohsen](docs/ask-mohsen.md)**: Not sure where to start? Describe the situation and get one next command, why it fits, and what to bring.
-- **[whats-the-problem](docs/whats-the-problem.md)**: Find the real problem behind a request or a prescribed solution, the one question that changes it, and the cheapest check. Writes `BRIEF.md`.
-- **[plan-research](docs/plan-research.md)**: Plan the smallest research that can change a decision: the riskiest assumption, the method, who to observe, and which result leads to which action. Writes `RESEARCH-PLAN.md`.
+- **[whats-the-problem](docs/whats-the-problem.md)**: Find the real problem behind a request or a prescribed solution, the one question that changes it, and the cheapest check. A written brief goes to `BRIEF.md`.
+- **[plan-research](docs/plan-research.md)**: Plan the smallest research that can change a decision: the riskiest assumption, the method, who to observe, and which result leads to which action. A written plan goes to `RESEARCH-PLAN.md`.
 - **[synthesize](docs/synthesize.md)**: Turn tickets, interviews, recordings or survey answers into traceable opportunities, with the rival explanation and the next check. Writes `OPPORTUNITIES.md`.
 - **[explore-solutions](docs/explore-solutions.md)**: Compare options that differ in mechanism, recommend one with what it sacrifices, and define the test that would reverse it. Writes `DECISIONS.md`.
 
@@ -121,7 +125,7 @@ Each user-invoked skill asks what you already have, keeps its chat reply short, 
 - **[evidence](docs/evidence.md)**: Separate what was observed from what was claimed, and trace every claim to its source.
 - **[sparring](docs/sparring.md)**: A sparring partner for your decisions: one question at a time, each with a recommendation, keeping facts apart from decisions.
 - **[research-methods](docs/research-methods.md)**: Which method answers which question, how deep to go given the stakes, and what to do without access to users.
-- **[stakeholders](docs/stakeholders.md)**: Bring decision-makers into the research so they adopt it (Tomer Sharon).
+- **[stakeholders](docs/stakeholders.md)**: Involve decision-makers in research to improve the chances they adopt its findings (Tomer Sharon).
 - **[desk-research](docs/desk-research.md)**: Compare external patterns and competitors, and state what they cannot tell you about your own users.
 - **[prototype](docs/prototype.md)**: Match fidelity to uncertainty and verify interactive paths, including recovery.
 - **[critique](docs/critique.md)**: Inspect a flow against its intended decision, product rules, accessibility and recovery.
@@ -140,6 +144,6 @@ Early. The user-invoked skills were refined in simulated sessions on Opus, not y
 
 ## Credits and license
 
-Inspired by [mattpocock/skills](https://github.com/mattpocock/skills): its structure, its invocation model, and the idea behind `sparring`, which started from his `grilling` skill.
+Inspired by [mattpocock/skills](https://github.com/mattpocock/skills): its structure and its invocation model. `sparring` began as an adapted copy of his `grilling` skill (MIT) and has since been rewritten; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 MIT, see [LICENSE](LICENSE).

@@ -1,3 +1,5 @@
+**English** | [العربية](ar/sparring.md)
+
 ## What it does
 
 `sparring` is a sparring partner for your decisions: it challenges a plan, idea or design one question at a time, each with its own recommendation, until the decisions that change the next step are settled. Facts are its job to find; decisions are yours, and it waits for them.
@@ -19,15 +21,15 @@ It recomputes what to ask after each answer. Silence is never agreement, and a y
 ## Common questions
 
 **It gave me a full list of every gap at once.**
-That is the failure this skill exists to prevent: a report you nod through instead of decisions you make. If it happens, ask it to spar one question at a time.
+Unless you asked for that, it is the failure this skill exists to prevent: a report you nod through instead of decisions you make. Ask it to go one question at a time.
 
 ## It's working if
 
-- The first reply asks one question, with options and a recommendation, and stops.
+- Unless you explicitly ask it to group independent questions, it starts with one question and a recommendation with its reason, and waits for your answer before anything that depends on it.
 - It looks up facts it can find instead of asking you.
 - Later questions depend on your earlier answers.
 - It stops once the next action is clear.
 
 ## Where it fits
 
-The interview primitive behind the entry commands, inspired by the `grilling` skill in [mattpocock/skills](https://github.com/mattpocock/skills). [product-model](product-model.md) hands it the open choices. See [ask-mohsen](ask-mohsen.md) for the map.
+The interview primitive behind the entry commands. It began as an adapted copy of the `grilling` skill in [mattpocock/skills](https://github.com/mattpocock/skills) and has since been rewritten. [product-model](product-model.md) hands it the open choices. See [ask-mohsen](ask-mohsen.md) for the map.

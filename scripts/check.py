@@ -33,6 +33,9 @@ if entry["name"] != plugin["name"] or entry.get("version") != plugin["version"]:
     fail("marketplace.json", "plugin name or version differs from plugin.json")
 
 readme = (ROOT / "README.md").read_text()
+readme_ar = (ROOT / "README.ar.md").read_text()
+if not (ROOT / "CONTRIBUTING.ar.md").exists():
+    fail("CONTRIBUTING.ar.md", "missing Arabic contributing guide")
 router = (ROOT / "skills/ask-mohsen/SKILL.md").read_text()
 
 for skill in skills:
@@ -68,12 +71,16 @@ for skill in skills:
 
     if not (ROOT / f"docs/{name}.md").exists():
         fail(where, f"missing docs/{name}.md")
+    if not (ROOT / f"docs/ar/{name}.md").exists():
+        fail(where, f"missing Arabic page docs/ar/{name}.md")
+    if f"docs/ar/{name}.md" not in readme_ar:
+        fail("README.ar.md", f"no reference to docs/ar/{name}.md")
     if f"docs/{name}.md" not in readme:
         fail("README.md", f"no reference to docs/{name}.md")
     if name != "ask-mohsen" and name not in router:
         fail("skills/ask-mohsen", f"router never mentions {name}")
 
-for path in [*ROOT.glob("skills/**/*.md"), *ROOT.glob("docs/*.md"), ROOT / "README.md"]:
+for path in [*ROOT.glob("skills/**/*.md"), *ROOT.glob("docs/**/*.md"), *ROOT.glob("*.md")]:
     if "—" in path.read_text():
         fail(str(path.relative_to(ROOT)), "contains an em dash; rewrite the sentence")
 

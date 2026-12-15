@@ -1,3 +1,5 @@
+**English** | [العربية](ar/critique.md)
+
 ## What it does
 
 `critique` reviews an existing screen or flow against the decision it is meant to support, the product's rules and what a person can actually predict from what is visible. Heuristics are prompts, not a checklist score, and a screenshot is enough to start.

@@ -1,3 +1,5 @@
+**English** | [العربية](ar/research-methods.md)
+
 ## What it does
 
 `research-methods` picks the cheapest method that answers a question with enough confidence. The question picks the method, never the reverse, and the depth follows what an error would cost: a reversible change may need only an inspection, an irreversible commitment needs direct evidence from the affected contexts.

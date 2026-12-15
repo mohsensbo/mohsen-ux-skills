@@ -1,5 +1,13 @@
 # mohsen-ux
 
+## 0.1.1
+
+### Docs
+
+- Arabic versions of the README, the contributing guide and every skill page (`README.ar.md`, `CONTRIBUTING.ar.md`, `docs/ar/`), in simple Modern Standard Arabic. A check keeps every English page paired with its Arabic one.
+- Restored the MIT notice for Matt Pocock's `grilling` skill: earlier versions of `sparring` in this repository's history contain substantial portions of it.
+- Docs now say which examples come from simulated sessions, how to type commands in Claude Code and Codex, and when skills write files. Several claims were softened to match what the skills actually do.
+
 ## 0.1.0
 
 First public release.

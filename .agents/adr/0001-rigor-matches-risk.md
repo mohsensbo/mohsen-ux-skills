@@ -22,3 +22,7 @@ Each skill asks "what does it cost if we're wrong?" and states which path it cho
 ## Consequences
 
 Skills stay opinionated with one visible reference each, and the trade-off is shown to the user rather than hidden.
+
+## Update, 2026-12-16
+
+The five-user guidance applies to qualitative usability testing of one user group; distinct groups and other methods need their own samples (NN/g). Not every skill states its risk reasoning or a single reference; the principle is applied most explicitly in `plan-research` and `research-methods`.

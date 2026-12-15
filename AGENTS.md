@@ -9,6 +9,7 @@ Keep every one of these in step, in the same commit:
 - `.claude-plugin/plugin.json`: the `skills` array lists exactly the folders in `skills/`. Bump `version` in `plugin.json` and `marketplace.json` together on release, and add an entry to `CHANGELOG.md`.
 - `skills/<name>/agents/openai.yaml`: Codex display name, short description, and the policy line for user-invoked skills.
 - `docs/<name>.md`: the human-facing page, following [.agents/writing-docs.md](./.agents/writing-docs.md). A rename moves the page; a removed skill keeps its page, marked archived.
+- `docs/ar/<name>.md` and `README.ar.md`: the Arabic versions. Every change to an English page, `README.md` or `CONTRIBUTING.md` is carried into its Arabic counterpart in the same commit, in simple Modern Standard Arabic. Skill names and commands stay in English.
 - `README.md`: the Reference section links the skill name to its docs page, grouped into User-invoked and Model-invoked.
 - `skills/ask-mohsen/SKILL.md`: the router names every skill and when to reach for it. A skill it never mentions, or a stale one it still routes to, is a router that lies.
 - Any `Call the Skill tool with "<name>"` line in other skills, after a rename.

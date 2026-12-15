@@ -1,6 +1,8 @@
+**English** | [العربية](ar/ask-mohsen.md)
+
 ## What it does
 
-`ask-mohsen` tells you which command to run next on a product problem, and why. It asks what you already have before it recommends anything, because material nobody has analysed yet is not missing evidence: thirty unwatched session recordings call for synthesis, not a new round of interviews.
+`ask-mohsen` tells you which command to run next on a product problem, and why. It asks what you already have before it recommends anything, because material nobody has analysed yet is not missing evidence: thirty unwatched session recordings call for synthesis first, which shows whether new interviews are still needed.
 
 ## When to reach for it
 

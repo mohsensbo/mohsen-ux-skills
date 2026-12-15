@@ -5,7 +5,9 @@ body:
   - type: markdown
     attributes:
       value: |
-        An idea stays open only if it clears both parts of the bar in [CONTRIBUTING.md](https://github.com/mohsensbo/mohsen-ux-skills/blob/main/CONTRIBUTING.md): an **observed failure** in a real session, and a fit with the philosophy (not ruled out in [`.out-of-scope/`](https://github.com/mohsensbo/mohsen-ux-skills/tree/main/.out-of-scope)).
+        An idea stays open only if it clears both parts of the bar in [CONTRIBUTING.md](https://github.com/mohsensbo/mohsen-ux-skills/blob/main/CONTRIBUTING.md): an **observed failure** in a real session or a controlled simulation, and a fit with the philosophy (not ruled out in [`.out-of-scope/`](https://github.com/mohsensbo/mohsen-ux-skills/tree/main/.out-of-scope)).
+
+        Replace company names, numbers and customer quotes with stand-ins before posting.
   - type: checkboxes
     id: read-scope
     attributes:
@@ -26,7 +28,7 @@ body:
     id: observed
     attributes:
       label: What went wrong
-      description: The real session where the skill fell short. What you asked, what it did, and why that was a problem. Include agent and model.
+      description: The real session or controlled simulation where the skill fell short. What you asked, what it did, and why that was a problem. Include agent and model.
     validations:
       required: true
   - type: textarea
