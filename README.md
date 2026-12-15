@@ -8,6 +8,8 @@
 
 Agent skills that make an AI agent think like a product designer, not take orders like one.
 
+For designers, researchers and product managers, and for anyone who has to decide what to build: founders, engineers building their own product, or a team handed a feature request.
+
 Ask an agent for a feature and it builds the feature. Ask it for research and it plans interviews. It rarely asks what the request is for, what you already know, or what the change costs someone else. Frameworks that try to fix this hand the agent a long process to follow, and the thinking gets lost in the paperwork.
 
 These skills are small and composable. Each one teaches a judgement a good designer makes, and each exists because an agent got that judgement wrong in a real session. They work with any model. Adapt them, and make them your own.
