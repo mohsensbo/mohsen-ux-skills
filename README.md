@@ -140,4 +140,6 @@ Early. The user-invoked skills were refined in simulated sessions on Opus, not y
 
 ## Credits and license
 
-MIT, see [LICENSE](LICENSE). `sparring` is adapted from Matt Pocock's `grilling` skill in [mattpocock/skills](https://github.com/mattpocock/skills), whose structure this repo follows; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Inspired by [mattpocock/skills](https://github.com/mattpocock/skills): its structure, its invocation model, and the idea behind `sparring`, which started from his `grilling` skill.
+
+MIT, see [LICENSE](LICENSE).

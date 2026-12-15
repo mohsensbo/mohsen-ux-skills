@@ -30,4 +30,4 @@ That is the failure this skill exists to prevent: a report you nod through inste
 
 ## Where it fits
 
-The interview primitive behind the entry commands, adapted from the `grilling` skill in [mattpocock/skills](https://github.com/mattpocock/skills). [product-model](product-model.md) hands it the open choices. See [ask-mohsen](ask-mohsen.md) for the map.
+The interview primitive behind the entry commands, inspired by the `grilling` skill in [mattpocock/skills](https://github.com/mattpocock/skills). [product-model](product-model.md) hands it the open choices. See [ask-mohsen](ask-mohsen.md) for the map.

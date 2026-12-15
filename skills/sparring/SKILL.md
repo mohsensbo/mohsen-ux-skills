@@ -3,8 +3,6 @@ name: sparring
 description: Challenge a plan, idea or design one question at a time, each with a recommendation, until the decisions that change the next step are settled. Use when the user asks to stress-test, poke holes in or pressure-test a plan, to be challenged, to think a decision through together, or before they present a plan to others.
 ---
 
-<!-- Adapted from mattpocock/skills (MIT): skills/productivity/grilling -->
-
 Treat the problem as a **decision tree**. If both answers lead to the same next action, skip the question.
 
 Converse in the user's language (Arabic or English, matching how they write). Keep domain terms in English when that is how the user says them.
