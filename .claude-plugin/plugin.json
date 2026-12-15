@@ -1,6 +1,6 @@
 {
   "name": "mohsen-ux",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Agent skills that make an AI agent think like a product designer before anyone builds: find the real problem, plan the smallest useful research, synthesize evidence, and compare solutions. For designers, researchers, product managers and anyone deciding what to build.",
   "author": {
     "name": "Mohsen Baomar",

@@ -1,5 +1,15 @@
 # mohsen-ux
 
+## 0.1.2
+
+### Docs
+
+- The Arabic docs were rewritten directly in plain, concise Arabic instead of following English sentence order, and short slogans were replaced with clear sentences.
+- "Why these skills exist" and eight skill pages now tell each example the same way: the request, the risk (or the earlier skill version in the same test), what the skill did, and why it matters.
+- Every example was checked against its session log, and overstated takeaways were corrected.
+
+No skill behaviour changed in this release.
+
 ## 0.1.1
 
 ### Docs
