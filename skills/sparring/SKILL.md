@@ -1,6 +1,6 @@
 ---
 name: sparring
-description: Stress-test a problem, plan or design when a human choice changes what happens next.
+description: Challenge a plan, idea or design one question at a time, each with a recommendation, until the decisions that change the next step are settled. Use when the user asks to stress-test, poke holes in or pressure-test a plan, to be challenged, to think a decision through together, or before they present a plan to others.
 ---
 
 <!-- Adapted from mattpocock/skills (MIT): skills/productivity/grilling -->
